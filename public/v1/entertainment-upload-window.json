@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "feed": "nxz-entertainment-upload-window",
-  "window_start": "2026-11-27T13:36:07.344429+00:00",
-  "window_end": "2026-12-04T13:36:07.344429+00:00",
+  "window_start": "2026-11-27T19:23:48.430530+00:00",
+  "window_end": "2026-12-04T19:23:48.430530+00:00",
   "creators": [
     {
       "channel_id": "UCRijo3ddMTht_IHyNSNXpNQ",
       "uploads": null,
       "views": null,
       "likes": null,
-      "pending": 7
+      "pending": 6
     },
     {
       "channel_id": "UC4G10tk3AHFuyMIuD3rHOBA",
@@ -21,15 +21,15 @@
     {
       "channel_id": "UCxOzbkk0bdVl6-tH1Fcajfg",
       "uploads": 2,
-      "views": 3434321.5,
-      "likes": 78873.5,
+      "views": 3544586.0,
+      "likes": 80510.0,
       "pending": 0
     },
     {
       "channel_id": "UCDogdKl7t7NHzQ95aEwkdMw",
       "uploads": 1,
-      "views": 4857180.0,
-      "likes": 79070.0,
+      "views": 4910318.0,
+      "likes": 79707.0,
       "pending": 0
     },
     {
@@ -69,10 +69,10 @@
     },
     {
       "channel_id": "UCbp9MyKCTEww4CxEzc_Tp0Q",
-      "uploads": null,
+      "uploads": 0,
       "views": null,
       "likes": null,
-      "pending": 1
+      "pending": 0
     },
     {
       "channel_id": "UCpB959t8iPrxQWj7G6n0ctQ",
@@ -83,10 +83,10 @@
     },
     {
       "channel_id": "UCfNWN9s_s8kRTCadk04WWJA",
-      "uploads": null,
+      "uploads": 0,
       "views": null,
       "likes": null,
-      "pending": 1
+      "pending": 0
     },
     {
       "channel_id": "UChntGq8THlUokhc1tT-M2wA",
@@ -119,8 +119,8 @@
     {
       "channel_id": "UC-lHJZR3Gqxm24_Vd_AJ5Yw",
       "uploads": 1,
-      "views": 4731221.0,
-      "likes": 109533.0,
+      "views": 4769537.0,
+      "likes": 110190.0,
       "pending": 0
     },
     {
@@ -170,7 +170,7 @@
       "uploads": null,
       "views": null,
       "likes": null,
-      "pending": 1
+      "pending": 2
     },
     {
       "channel_id": "UCWxlUwW9BgGISaakjGM37aw",
@@ -209,9 +209,9 @@
     },
     {
       "channel_id": "UCAW-NpUFkMyCNrvRSSGIvDQ",
-      "uploads": 2,
-      "views": 67235.0,
-      "likes": 878.0,
+      "uploads": 3,
+      "views": 45580.333333333336,
+      "likes": 628.0,
       "pending": 0
     },
     {
@@ -219,7 +219,7 @@
       "uploads": null,
       "views": null,
       "likes": null,
-      "pending": 1
+      "pending": 2
     }
   ]
 }
