@@ -2,53 +2,62 @@
   "schema_version": 1,
   "feed": "nxz-creator-videos",
   "channel_id": "UC68TLK0mAEzUyHx5x5k-S1Q",
-  "generated_at": "2026-12-06T19:10:40Z",
+  "generated_at": "2026-12-07T01:30:36Z",
   "scope": "observed_youtube_videos_only",
   "videos": [
+    {
+      "video_id": "UCUSDXJLTEM",
+      "title": "I Trained My Arms Every Day For 30 Days",
+      "published_at": "2026-12-06T16:00:09Z",
+      "observed_at": "2026-12-07T01:29:02Z",
+      "views": 930860,
+      "likes": 22144,
+      "comments": 1239
+    },
     {
       "video_id": "XKU_GZc6H8Y",
       "title": "How Much Do Fitness Influencers Actually Know? (Ft. Lean Beef Patty)",
       "published_at": "2026-11-13T16:25:06Z",
-      "observed_at": "2026-12-06T19:08:59Z",
-      "views": 8067936,
-      "likes": 180079,
-      "comments": 1199
+      "observed_at": "2026-12-07T01:29:02Z",
+      "views": 8085216,
+      "likes": 180351,
+      "comments": 1201
     },
     {
       "video_id": "El8P1hp7lRQ",
       "title": "How Many Energy Drinks Can You Have Before It’s A Problem?",
       "published_at": "2026-10-28T16:17:43Z",
-      "observed_at": "2026-12-06T19:08:59Z",
-      "views": 7416270,
-      "likes": 217076,
+      "observed_at": "2026-12-07T01:29:02Z",
+      "views": 7418001,
+      "likes": 217107,
       "comments": 2960
     },
     {
       "video_id": "RK4UVg08wt0",
       "title": "What Do 100 Calories Actually Look Like?",
       "published_at": "2026-10-17T15:07:36Z",
-      "observed_at": "2026-12-06T19:08:59Z",
-      "views": 4985466,
-      "likes": 106494,
+      "observed_at": "2026-12-07T01:29:02Z",
+      "views": 4990673,
+      "likes": 106558,
       "comments": 880
     },
     {
       "video_id": "JVO00Ulr5BE",
       "title": "The Best & Worst Peptides (Ranked)",
       "published_at": "2026-10-08T15:41:18Z",
-      "observed_at": "2026-12-06T19:08:59Z",
-      "views": 4174990,
-      "likes": 128705,
+      "observed_at": "2026-12-07T01:29:02Z",
+      "views": 4179493,
+      "likes": 128807,
       "comments": 1624
     },
     {
       "video_id": "H6SiAe-VObA",
       "title": "Peptides Are Insane",
       "published_at": "2026-09-28T15:30:01Z",
-      "observed_at": "2026-12-06T19:08:59Z",
-      "views": 20294786,
-      "likes": 261952,
-      "comments": 10425
+      "observed_at": "2026-12-07T01:29:02Z",
+      "views": 20308388,
+      "likes": 262039,
+      "comments": 10429
     }
   ]
 }
