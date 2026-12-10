@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "feed": "nxz-music-upload-window",
-  "window_start": "2026-12-02T19:21:12.249982+00:00",
-  "window_end": "2026-12-09T19:21:12.249982+00:00",
+  "window_start": "2026-12-03T01:53:26.354842+00:00",
+  "window_end": "2026-12-10T01:53:26.354842+00:00",
   "creators": [
     {
       "channel_id": "UC1n_PfsVqxllCcnMPlxBIjw",
@@ -37,7 +37,7 @@
       "uploads": null,
       "views": null,
       "likes": null,
-      "pending": 4
+      "pending": 5
     },
     {
       "channel_id": "UCKC11MOR51CLg4JpYj8jb4g",
@@ -58,7 +58,7 @@
       "uploads": null,
       "views": null,
       "likes": null,
-      "pending": 2
+      "pending": 1
     },
     {
       "channel_id": "UCqf-kTp9ERV5T1rPayno7LA",
@@ -83,10 +83,10 @@
     },
     {
       "channel_id": "UCVS88tG_NYgxF6Udnx2815Q",
-      "uploads": null,
-      "views": null,
-      "likes": null,
-      "pending": 1
+      "uploads": 1,
+      "views": 129162.0,
+      "likes": 3394.0,
+      "pending": 0
     },
     {
       "channel_id": "UCAkIMkEaa9sZmjcy7mfd5lQ",
@@ -105,8 +105,8 @@
     {
       "channel_id": "UC0gOw4iy-6HwO01q-gA1B0Q",
       "uploads": 1,
-      "views": 340260.0,
-      "likes": 15623.0,
+      "views": 343755.0,
+      "likes": 15690.0,
       "pending": 0
     },
     {
