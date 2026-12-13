@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "feed": "nxz-youtube-comparison",
-  "window_end": "2026-12-13T13:28:04.764978+00:00",
+  "window_end": "2026-12-13T21:41:13.818531+00:00",
   "creators": [
     {
       "channel_id": "UC-J-KZfRV8c13fOCkhXdLiQ",
@@ -35,16 +35,16 @@
         },
         "1y": {
           "uploads": 25,
-          "views": 4298292.083333333,
+          "views": 4305654.375,
           "views_sample": 24,
-          "likes": 43334.16,
+          "likes": 43359.88,
           "likes_sample": 25
         },
         "all": {
           "uploads": 343,
-          "views": 39322834.31378299,
+          "views": 39326859.65102639,
           "views_sample": 341,
-          "likes": 327734.26822157437,
+          "likes": 327741.749271137,
           "likes_sample": 343
         }
       }
@@ -74,16 +74,16 @@
         },
         "30d": {
           "uploads": 2,
-          "views": 3458192.0,
+          "views": 3465864.5,
           "views_sample": 2,
-          "likes": 75961.0,
+          "likes": 76052.5,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 19,
-          "views": 3377462.8947368423,
+          "views": 3378596.8947368423,
           "views_sample": 19,
-          "likes": 141177.63157894736,
+          "likes": 141190.68421052632,
           "likes_sample": 19
         },
         "all": null
@@ -107,30 +107,30 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 738712.5,
+          "views": 773004.0,
           "views_sample": 2,
-          "likes": 60534.0,
+          "likes": 62118.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 2,
-          "views": 738712.5,
+          "views": 773004.0,
           "views_sample": 2,
-          "likes": 60534.0,
+          "likes": 62118.0,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 4,
-          "views": 796826.25,
+          "views": 814440.75,
           "views_sample": 4,
-          "likes": 49008.75,
+          "likes": 49813.0,
           "likes_sample": 4
         },
         "all": {
           "uploads": 193,
-          "views": 25568287.875647668,
+          "views": 25570240.756476685,
           "views_sample": 193,
-          "likes": 296599.67357512953,
+          "likes": 296618.6476683938,
           "likes_sample": 193
         }
       }
@@ -153,23 +153,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 46708.0,
+          "views": 47594.0,
           "views_sample": 1,
-          "likes": 2080.0,
+          "likes": 2111.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 4,
-          "views": 57239.0,
+          "views": 57649.25,
           "views_sample": 4,
-          "likes": 2963.25,
+          "likes": 2975.75,
           "likes_sample": 4
         },
         "1y": {
           "uploads": 60,
-          "views": 265287.38333333336,
+          "views": 265454.0833333333,
           "views_sample": 60,
-          "likes": 7084.033333333334,
+          "likes": 7086.666666666667,
           "likes_sample": 60
         },
         "all": null
@@ -179,38 +179,38 @@
       "channel_id": "UC0DZmkupLYwc0yDsfocLh0A",
       "subscribers": 23300000,
       "featured": {
-        "videoId": "SwbPm6-3WKM",
-        "title": "I Crash Tested GTA 6 FASTEST Supercar",
-        "publishedAt": "2026-12-13T01:00:22+00:00"
+        "videoId": "TyYtKV6eGEI",
+        "title": "I Opened SECRET Containers In GTA 6",
+        "publishedAt": "2026-12-13T19:00:28+00:00"
       },
       "windows": {
         "1d": {
-          "uploads": 9,
-          "views": 10635.888888888889,
-          "views_sample": 9,
-          "likes": 248.88888888888889,
-          "likes_sample": 9
+          "uploads": 10,
+          "views": 13965.5,
+          "views_sample": 10,
+          "likes": 290.9,
+          "likes_sample": 10
         },
         "7d": {
-          "uploads": 29,
-          "views": 55722.03448275862,
-          "views_sample": 29,
-          "likes": 940.4827586206897,
-          "likes_sample": 29
+          "uploads": 32,
+          "views": 37899.875,
+          "views_sample": 32,
+          "likes": 780.5625,
+          "likes_sample": 32
         },
         "30d": {
-          "uploads": 146,
-          "views": 131966.80821917808,
-          "views_sample": 146,
-          "likes": 2227.9383561643835,
-          "likes_sample": 146
+          "uploads": 150,
+          "views": 128563.64,
+          "views_sample": 150,
+          "likes": 2146.42,
+          "likes_sample": 150
         },
         "1y": {
-          "uploads": 347,
-          "views": 154666.6195965418,
-          "views_sample": 347,
-          "likes": 2989.2737752161383,
-          "likes_sample": 347
+          "uploads": 352,
+          "views": 152969.8721590909,
+          "views_sample": 352,
+          "likes": 2954.6477272727275,
+          "likes_sample": 352
         },
         "all": null
       }
@@ -254,9 +254,9 @@
         },
         "all": {
           "uploads": 75,
-          "views": 363577.85333333333,
+          "views": 363591.4666666667,
           "views_sample": 75,
-          "likes": 11074.093333333334,
+          "likes": 11074.213333333333,
           "likes_sample": 75
         }
       }
@@ -279,23 +279,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 3872653.0,
+          "views": 4905757.0,
           "views_sample": 1,
-          "likes": 62163.0,
+          "likes": 65002.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 1,
-          "views": 3872653.0,
+          "views": 4905757.0,
           "views_sample": 1,
-          "likes": 62163.0,
+          "likes": 65002.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 5,
-          "views": 12457331.6,
+          "views": 12712811.2,
           "views_sample": 5,
-          "likes": 143722.6,
+          "likes": 144560.2,
           "likes_sample": 5
         },
         "all": null
@@ -318,31 +318,31 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 1,
-          "views": 367201.0,
-          "views_sample": 1,
-          "likes": 16277.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "30d": {
           "uploads": 1,
-          "views": 367201.0,
+          "views": 369510.0,
           "views_sample": 1,
-          "likes": 16277.0,
+          "likes": 16338.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 17,
-          "views": 513756.0,
+          "views": 514436.70588235295,
           "views_sample": 17,
-          "likes": 16826.117647058825,
+          "likes": 16834.764705882353,
           "likes_sample": 17
         },
         "all": {
           "uploads": 230,
-          "views": 19788497.626086958,
+          "views": 19790285.317391306,
           "views_sample": 230,
-          "likes": 237403.3,
+          "likes": 237409.7304347826,
           "likes_sample": 230
         }
       }
@@ -371,24 +371,24 @@
           "likes_sample": 0
         },
         "30d": {
-          "uploads": 1,
-          "views": 2021285.0,
-          "views_sample": 1,
-          "likes": 31550.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "1y": {
           "uploads": 26,
-          "views": 1409478.8846153845,
+          "views": 1409883.6538461538,
           "views_sample": 26,
-          "likes": 22138.576923076922,
+          "likes": 22142.46153846154,
           "likes_sample": 26
         },
         "all": {
           "uploads": 117,
-          "views": 16069809.52991453,
+          "views": 16070616.717948718,
           "views_sample": 117,
-          "likes": 169128.9829059829,
+          "likes": 169129.11965811966,
           "likes_sample": 117
         }
       }
@@ -432,9 +432,9 @@
         },
         "all": {
           "uploads": 140,
-          "views": 5805414.15,
+          "views": 5805450.385714286,
           "views_sample": 140,
-          "likes": 250722.37857142856,
+          "likes": 250719.29285714286,
           "likes_sample": 140
         }
       }
@@ -464,23 +464,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 3601825.0,
+          "views": 3613571.0,
           "views_sample": 1,
-          "likes": 99409.0,
+          "likes": 99563.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 1,
-          "views": 3601825.0,
+          "views": 3613571.0,
           "views_sample": 1,
-          "likes": 99409.0,
+          "likes": 99563.0,
           "likes_sample": 1
         },
         "all": {
           "uploads": 149,
-          "views": 8551755.308724832,
+          "views": 8552266.986577181,
           "views_sample": 149,
-          "likes": 201782.75167785236,
+          "likes": 201784.9597315436,
           "likes_sample": 149
         }
       }
@@ -510,16 +510,16 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 20516.0,
+          "views": 20537.0,
           "views_sample": 1,
           "likes": 520.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 20,
-          "views": 84919.2,
+          "views": 84975.35,
           "views_sample": 20,
-          "likes": 2563.6,
+          "likes": 2564.45,
           "likes_sample": 20
         },
         "all": null
@@ -564,9 +564,9 @@
         },
         "all": {
           "uploads": 66,
-          "views": 8960227.545454545,
+          "views": 8960800.5,
           "views_sample": 66,
-          "likes": 151661.22727272726,
+          "likes": 151662.4090909091,
           "likes_sample": 66
         }
       }
@@ -610,9 +610,9 @@
         },
         "all": {
           "uploads": 40,
-          "views": 37931182.575,
+          "views": 37935043.7,
           "views_sample": 40,
-          "likes": 572874.45,
+          "likes": 572885.55,
           "likes_sample": 40
         }
       }
@@ -635,23 +635,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 383535.0,
+          "views": 398799.0,
           "views_sample": 1,
-          "likes": 22200.0,
+          "likes": 22990.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 3,
-          "views": 900532.6666666666,
+          "views": 907832.3333333334,
           "views_sample": 3,
-          "likes": 67978.33333333333,
+          "likes": 68401.66666666667,
           "likes_sample": 3
         },
         "1y": {
           "uploads": 44,
-          "views": 1602540.8863636365,
+          "views": 1603676.5454545454,
           "views_sample": 44,
-          "likes": 109073.13636363637,
+          "likes": 109128.5,
           "likes_sample": 44
         },
         "all": null
@@ -689,16 +689,16 @@
         },
         "1y": {
           "uploads": 3,
-          "views": 113724648.0,
+          "views": 113864655.66666667,
           "views_sample": 3,
-          "likes": 765786.3333333334,
+          "likes": 766121.3333333334,
           "likes_sample": 3
         },
         "all": {
           "uploads": 28,
-          "views": 48649516.78571428,
+          "views": 48666727.428571425,
           "views_sample": 28,
-          "likes": 360474.14285714284,
+          "likes": 360515.03571428574,
           "likes_sample": 28
         }
       }
@@ -721,23 +721,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 574447.5,
+          "views": 630278.5,
           "views_sample": 2,
-          "likes": 10503.5,
+          "likes": 11591.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 6,
-          "views": 2653124.0,
+          "views": 2693478.6666666665,
           "views_sample": 6,
-          "likes": 29420.666666666668,
+          "likes": 30068.333333333332,
           "likes_sample": 6
         },
         "1y": {
           "uploads": 67,
-          "views": 11983393.865671642,
+          "views": 11993199.910447761,
           "views_sample": 67,
-          "likes": 184981.14925373133,
+          "likes": 185065.76119402985,
           "likes_sample": 67
         },
         "all": null
@@ -775,16 +775,16 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 759122.0,
+          "views": 759686.0,
           "views_sample": 1,
-          "likes": 20472.0,
+          "likes": 20471.0,
           "likes_sample": 1
         },
         "all": {
           "uploads": 20,
-          "views": 13122036.45,
+          "views": 13123877.1,
           "views_sample": 20,
-          "likes": 246122.65,
+          "likes": 246133.5,
           "likes_sample": 20
         }
       }
@@ -821,9 +821,9 @@
         },
         "1y": {
           "uploads": 34,
-          "views": 341028.5,
+          "views": 341193.5882352941,
           "views_sample": 34,
-          "likes": 25149.970588235294,
+          "likes": 25153.91176470588,
           "likes_sample": 34
         },
         "all": null
@@ -854,23 +854,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 1395999.0,
+          "views": 1400652.0,
           "views_sample": 1,
-          "likes": 21434.0,
+          "likes": 21478.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 7,
-          "views": 1607162.4285714286,
+          "views": 1608044.4285714286,
           "views_sample": 7,
-          "likes": 48806.57142857143,
+          "likes": 48814.28571428572,
           "likes_sample": 7
         },
         "all": {
           "uploads": 399,
-          "views": 3233227.30075188,
+          "views": 3233316.238095238,
           "views_sample": 399,
-          "likes": 67630.73684210527,
+          "likes": 67630.65664160402,
           "likes_sample": 399
         }
       }
@@ -892,24 +892,24 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 1,
-          "views": 3961360.0,
-          "views_sample": 1,
-          "likes": 65371.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "30d": {
-          "uploads": 2,
-          "views": 6204484.0,
-          "views_sample": 2,
-          "likes": 126420.0,
-          "likes_sample": 2
+          "uploads": 1,
+          "views": 3996326.0,
+          "views_sample": 1,
+          "likes": 65855.0,
+          "likes_sample": 1
         },
         "1y": {
           "uploads": 27,
-          "views": 7086348.407407408,
+          "views": 7091384.37037037,
           "views_sample": 27,
-          "likes": 188918.37037037036,
+          "likes": 189003.33333333334,
           "likes_sample": 27
         },
         "all": null
@@ -979,30 +979,30 @@
         },
         "7d": {
           "uploads": 4,
-          "views": 96517.5,
+          "views": 97602.0,
           "views_sample": 4,
-          "likes": 3699.5,
+          "likes": 3745.0,
           "likes_sample": 4
         },
         "30d": {
           "uploads": 8,
-          "views": 180765.625,
+          "views": 182926.5,
           "views_sample": 8,
-          "likes": 5808.625,
+          "likes": 5856.125,
           "likes_sample": 8
         },
         "1y": {
           "uploads": 55,
-          "views": 303006.14545454545,
+          "views": 303517.0909090909,
           "views_sample": 55,
-          "likes": 5058.654545454546,
+          "likes": 5067.890909090909,
           "likes_sample": 55
         },
         "all": {
           "uploads": 194,
-          "views": 7611102.845360825,
+          "views": 7611681.453608247,
           "views_sample": 194,
-          "likes": 85098.09793814433,
+          "likes": 85101.88659793814,
           "likes_sample": 194
         }
       }
@@ -1039,16 +1039,16 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 656270.0,
+          "views": 656273.0,
           "views_sample": 1,
           "likes": 2311.0,
           "likes_sample": 1
         },
         "all": {
           "uploads": 86,
-          "views": 11350104.593023255,
+          "views": 11350579.872093024,
           "views_sample": 86,
-          "likes": 113519.31764705882,
+          "likes": 113520.22352941177,
           "likes_sample": 85
         }
       }
@@ -1071,23 +1071,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 3508438.5,
+          "views": 3659087.5,
           "views_sample": 2,
-          "likes": 87614.5,
+          "likes": 91227.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 12,
-          "views": 2686560.4166666665,
+          "views": 2716322.25,
           "views_sample": 12,
-          "likes": 72359.0,
+          "likes": 73054.83333333333,
           "likes_sample": 12
         },
         "1y": {
           "uploads": 168,
-          "views": 2617867.1666666665,
+          "views": 2621072.910714286,
           "views_sample": 168,
-          "likes": 94326.97619047618,
+          "likes": 94391.32142857143,
           "likes_sample": 168
         },
         "all": null
@@ -1111,23 +1111,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 57393.5,
+          "views": 62305.5,
           "views_sample": 2,
-          "likes": 5651.0,
+          "likes": 6002.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 6,
-          "views": 149008.5,
+          "views": 152570.33333333334,
           "views_sample": 6,
-          "likes": 9489.166666666666,
+          "likes": 9643.5,
           "likes_sample": 6
         },
         "1y": {
           "uploads": 71,
-          "views": 357912.8450704225,
+          "views": 358318.25352112675,
           "views_sample": 71,
-          "likes": 24368.788732394365,
+          "likes": 24382.88732394366,
           "likes_sample": 71
         },
         "all": null
@@ -1135,7 +1135,7 @@
     },
     {
       "channel_id": "UCA2tt9GSU2sl8rAqjlLR3mQ",
-      "subscribers": 9760000,
+      "subscribers": 9750000,
       "featured": {
         "videoId": "v5PEJtaHga4",
         "title": "Beating Minecraft Hardcore - ALL Bosses (1 LIFE ONLY)",
@@ -1165,16 +1165,16 @@
         },
         "1y": {
           "uploads": 22,
-          "views": 1865592.2727272727,
+          "views": 1865672.4090909092,
           "views_sample": 22,
-          "likes": 55839.59090909091,
+          "likes": 55838.86363636364,
           "likes_sample": 22
         },
         "all": {
           "uploads": 96,
-          "views": 7872685.854166667,
+          "views": 7872801.416666667,
           "views_sample": 96,
-          "likes": 310091.0625,
+          "likes": 310085.5416666667,
           "likes_sample": 96
         }
       }
@@ -1197,23 +1197,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 762514.0,
+          "views": 893534.0,
           "views_sample": 1,
-          "likes": 13254.0,
+          "likes": 14558.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 5,
-          "views": 1337831.0,
+          "views": 1366821.8,
           "views_sample": 5,
-          "likes": 21502.4,
+          "likes": 21785.4,
           "likes_sample": 5
         },
         "1y": {
           "uploads": 53,
-          "views": 1414508.9433962265,
+          "views": 1417571.566037736,
           "views_sample": 53,
-          "likes": 35927.35849056604,
+          "likes": 35956.15094339623,
           "likes_sample": 53
         },
         "all": null
@@ -1223,38 +1223,38 @@
       "channel_id": "UCAW-NpUFkMyCNrvRSSGIvDQ",
       "subscribers": 23400000,
       "featured": {
-        "videoId": "cdHQIfYCtIA",
-        "title": "it really was that good",
-        "publishedAt": "2026-12-08T18:00:04+00:00"
+        "videoId": "vZ9xhmso2X8",
+        "title": "We Took This Season For Granted",
+        "publishedAt": "2026-12-13T18:00:01+00:00"
       },
       "windows": {
         "1d": {
-          "uploads": 0,
-          "views": null,
-          "views_sample": 0,
-          "likes": null,
-          "likes_sample": 0
-        },
-        "7d": {
           "uploads": 1,
-          "views": 65576.0,
+          "views": 10025.0,
           "views_sample": 1,
-          "likes": 768.0,
+          "likes": 335.0,
           "likes_sample": 1
         },
+        "7d": {
+          "uploads": 2,
+          "views": 38506.0,
+          "views_sample": 2,
+          "likes": 556.5,
+          "likes_sample": 2
+        },
         "30d": {
-          "uploads": 7,
-          "views": 173624.57142857142,
-          "views_sample": 7,
-          "likes": 1912.5714285714287,
-          "likes_sample": 7
+          "uploads": 8,
+          "views": 153498.375,
+          "views_sample": 8,
+          "likes": 1718.375,
+          "likes_sample": 8
         },
         "1y": {
-          "uploads": 196,
-          "views": 78744.79081632652,
-          "views_sample": 196,
-          "likes": 1723.4744897959183,
-          "likes_sample": 196
+          "uploads": 197,
+          "views": 78414.54314720813,
+          "views_sample": 197,
+          "likes": 1716.6802030456852,
+          "likes_sample": 197
         },
         "all": null
       }
@@ -1284,16 +1284,16 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 17846.0,
+          "views": 17873.0,
           "views_sample": 1,
           "likes": 1011.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 29,
-          "views": 1044809.2068965518,
+          "views": 1046337.5862068966,
           "views_sample": 29,
-          "likes": 15380.862068965518,
+          "likes": 15389.689655172413,
           "likes_sample": 29
         },
         "all": null
@@ -1331,16 +1331,16 @@
         },
         "1y": {
           "uploads": 11,
-          "views": 1515371.0,
+          "views": 1517140.2727272727,
           "views_sample": 11,
-          "likes": 32683.272727272728,
+          "likes": 32701.636363636364,
           "likes_sample": 11
         },
         "all": {
           "uploads": 202,
-          "views": 2451971.8415841586,
+          "views": 2452130.8514851485,
           "views_sample": 202,
-          "likes": 87605.63366336633,
+          "likes": 87606.23762376238,
           "likes_sample": 202
         }
       }
@@ -1362,24 +1362,24 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 1,
-          "views": 9021933.0,
-          "views_sample": 1,
-          "likes": 80923.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "30d": {
           "uploads": 6,
-          "views": 6879597.833333333,
+          "views": 6916185.666666667,
           "views_sample": 6,
-          "likes": 104328.0,
+          "likes": 104633.83333333333,
           "likes_sample": 6
         },
         "1y": {
           "uploads": 131,
-          "views": 2616975.9770992366,
+          "views": 2620030.9083969467,
           "views_sample": 131,
-          "likes": 54342.64122137405,
+          "likes": 54371.8320610687,
           "likes_sample": 131
         },
         "all": null
@@ -1402,24 +1402,24 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 2,
-          "views": 5127382.0,
-          "views_sample": 2,
-          "likes": 81800.5,
-          "likes_sample": 2
+          "uploads": 1,
+          "views": 1800955.0,
+          "views_sample": 1,
+          "likes": 61156.0,
+          "likes_sample": 1
         },
         "30d": {
           "uploads": 7,
-          "views": 4472768.285714285,
+          "views": 4491330.285714285,
           "views_sample": 7,
-          "likes": 92588.71428571429,
+          "likes": 92847.14285714286,
           "likes_sample": 7
         },
         "1y": {
           "uploads": 89,
-          "views": 6760236.786516854,
+          "views": 6763497.696629213,
           "views_sample": 89,
-          "likes": 146620.73033707865,
+          "likes": 146657.91011235956,
           "likes_sample": 89
         },
         "all": null
@@ -1467,7 +1467,7 @@
     },
     {
       "channel_id": "UCByOQJjav0CUDwxCk-jVNRQ",
-      "subscribers": 33300000,
+      "subscribers": 33400000,
       "featured": {
         "videoId": "vCRsQ_rHCO0",
         "title": "DRAKE FT. SEXYY RED - CHEETAH PRINT",
@@ -1497,16 +1497,16 @@
         },
         "1y": {
           "uploads": 12,
-          "views": 4671337.363636363,
+          "views": 4678320.7272727275,
           "views_sample": 11,
-          "likes": 93894.33333333333,
+          "likes": 93929.08333333333,
           "likes_sample": 12
         },
         "all": {
           "uploads": 112,
-          "views": 10826037.366972476,
+          "views": 10827617.633027524,
           "views_sample": 109,
-          "likes": 126128.73214285714,
+          "likes": 126136.26785714286,
           "likes_sample": 112
         }
       }
@@ -1536,16 +1536,16 @@
         },
         "30d": {
           "uploads": 2,
-          "views": 869243.0,
+          "views": 875988.0,
           "views_sample": 2,
-          "likes": 7535.5,
+          "likes": 7542.5,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 32,
-          "views": 749847.5,
+          "views": 750451.21875,
           "views_sample": 32,
-          "likes": 12921.84375,
+          "likes": 12923.25,
           "likes_sample": 32
         },
         "all": null
@@ -1590,9 +1590,9 @@
         },
         "all": {
           "uploads": 330,
-          "views": 6602911.903030303,
+          "views": 6602921.627272727,
           "views_sample": 330,
-          "likes": 253548.4515151515,
+          "likes": 253546.0181818182,
           "likes_sample": 330
         }
       }
@@ -1601,38 +1601,38 @@
       "channel_id": "UCDogdKl7t7NHzQ95aEwkdMw",
       "subscribers": 23400000,
       "featured": {
-        "videoId": "9VRqCrC_FRA",
-        "title": "SIDEMEN HIDE & SEEK VS 30 YOUTUBERS AT F1 RACE TRACK",
-        "publishedAt": "2026-12-06T19:00:01+00:00"
+        "videoId": "d772c1ucOZs",
+        "title": "SIDEMEN SILENT LIBRARY 3",
+        "publishedAt": "2026-12-13T19:00:34+00:00"
       },
       "windows": {
         "1d": {
-          "uploads": 0,
-          "views": null,
-          "views_sample": 0,
-          "likes": null,
-          "likes_sample": 0
+          "uploads": 1,
+          "views": 367144.0,
+          "views_sample": 1,
+          "likes": 24722.0,
+          "likes_sample": 1
         },
         "7d": {
           "uploads": 1,
-          "views": 5017136.0,
+          "views": 367144.0,
           "views_sample": 1,
-          "likes": 87325.0,
+          "likes": 24722.0,
           "likes_sample": 1
         },
         "30d": {
-          "uploads": 4,
-          "views": 6557610.75,
-          "views_sample": 4,
-          "likes": 145011.5,
-          "likes_sample": 4
+          "uploads": 5,
+          "views": 5347127.0,
+          "views_sample": 5,
+          "likes": 121230.4,
+          "likes_sample": 5
         },
         "1y": {
-          "uploads": 81,
-          "views": 6399319.012345679,
-          "views_sample": 81,
-          "likes": 141779.06172839506,
-          "likes_sample": 81
+          "uploads": 82,
+          "views": 6328879.341463415,
+          "views_sample": 82,
+          "likes": 140377.30487804877,
+          "likes_sample": 82
         },
         "all": null
       }
@@ -1676,9 +1676,9 @@
         },
         "all": {
           "uploads": 255,
-          "views": 765045.3411764706,
+          "views": 765065.1843137254,
           "views_sample": 255,
-          "likes": 16403.666666666668,
+          "likes": 16403.76862745098,
           "likes_sample": 255
         }
       }
@@ -1708,23 +1708,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 444960.0,
+          "views": 446031.0,
           "views_sample": 1,
-          "likes": 7387.0,
+          "likes": 7397.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 26,
-          "views": 533018.6153846154,
+          "views": 533368.8461538461,
           "views_sample": 26,
-          "likes": 11247.538461538461,
+          "likes": 11250.038461538461,
           "likes_sample": 26
         },
         "all": {
           "uploads": 214,
-          "views": 5929985.1869158875,
+          "views": 5930454.714953271,
           "views_sample": 214,
-          "likes": 99543.44623655915,
+          "likes": 99544.74731182796,
           "likes_sample": 186
         }
       }
@@ -1747,30 +1747,30 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 1116108.0,
+          "views": 1215957.0,
           "views_sample": 1,
-          "likes": 20001.0,
+          "likes": 21258.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 5,
-          "views": 1093180.4,
+          "views": 1119340.2,
           "views_sample": 5,
-          "likes": 16447.2,
+          "likes": 16759.8,
           "likes_sample": 5
         },
         "1y": {
           "uploads": 37,
-          "views": 1472993.2162162163,
+          "views": 1477418.3243243243,
           "views_sample": 37,
-          "likes": 37356.0,
+          "likes": 37410.21621621621,
           "likes_sample": 37
         },
         "all": {
           "uploads": 397,
-          "views": 2850913.9622166245,
+          "views": 2851603.002518892,
           "views_sample": 397,
-          "likes": 87556.31234256928,
+          "likes": 87561.73803526448,
           "likes_sample": 397
         }
       }
@@ -1833,23 +1833,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 83311.0,
+          "views": 85201.0,
           "views_sample": 2,
-          "likes": 1740.5,
+          "likes": 1769.5,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 15,
-          "views": 80755.73333333334,
+          "views": 81117.86666666667,
           "views_sample": 15,
-          "likes": 1603.8666666666666,
+          "likes": 1608.8,
           "likes_sample": 15
         },
         "1y": {
           "uploads": 180,
-          "views": 111591.3,
+          "views": 111665.61111111111,
           "views_sample": 180,
-          "likes": 3245.7944444444443,
+          "likes": 3246.6222222222223,
           "likes_sample": 180
         },
         "all": null
@@ -1887,9 +1887,9 @@
         },
         "1y": {
           "uploads": 7,
-          "views": 7607570.428571428,
+          "views": 7612166.142857143,
           "views_sample": 7,
-          "likes": 309515.0,
+          "likes": 309638.14285714284,
           "likes_sample": 7
         },
         "all": null
@@ -1913,24 +1913,24 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 222616.0,
+          "views": 232309.5,
           "views_sample": 2,
-          "likes": 7063.5,
+          "likes": 7290.5,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 13,
-          "views": 276483.1538461539,
+          "views": 278603.6153846154,
           "views_sample": 13,
-          "likes": 10244.076923076924,
+          "likes": 10295.692307692309,
           "likes_sample": 13
         },
         "1y": {
-          "uploads": 202,
-          "views": 825759.4851485149,
-          "views_sample": 202,
-          "likes": 29086.787128712873,
-          "likes_sample": 202
+          "uploads": 201,
+          "views": 828669.4825870647,
+          "views_sample": 201,
+          "likes": 29184.2039800995,
+          "likes_sample": 201
         },
         "all": null
       }
@@ -1960,16 +1960,16 @@
         },
         "30d": {
           "uploads": 2,
-          "views": 1334777.0,
+          "views": 1339943.5,
           "views_sample": 2,
-          "likes": 14680.5,
+          "likes": 14741.0,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 114,
-          "views": 9168345.350877194,
+          "views": 9176781.97368421,
           "views_sample": 114,
-          "likes": 153328.9649122807,
+          "likes": 153383.09649122806,
           "likes_sample": 114
         },
         "all": null
@@ -2007,7 +2007,7 @@
         },
         "1y": {
           "uploads": 2,
-          "views": 1071174.0,
+          "views": 1071214.5,
           "views_sample": 2,
           "likes": 19995.0,
           "likes_sample": 2
@@ -2033,23 +2033,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 4517833.0,
+          "views": 4595451.0,
           "views_sample": 2,
-          "likes": 50356.0,
+          "likes": 51040.5,
           "likes_sample": 2
         },
         "30d": {
-          "uploads": 10,
-          "views": 3407044.3,
-          "views_sample": 10,
-          "likes": 40082.8,
-          "likes_sample": 10
+          "uploads": 9,
+          "views": 3698196.3333333335,
+          "views_sample": 9,
+          "likes": 41467.333333333336,
+          "likes_sample": 9
         },
         "1y": {
           "uploads": 87,
-          "views": 7205783.862068965,
+          "views": 7211660.0,
           "views_sample": 87,
-          "likes": 144381.72413793104,
+          "likes": 144423.183908046,
           "likes_sample": 87
         },
         "all": null
@@ -2073,23 +2073,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 294185.5,
+          "views": 307441.0,
           "views_sample": 2,
-          "likes": 5983.0,
+          "likes": 6138.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 12,
-          "views": 374957.8333333333,
+          "views": 377491.6666666667,
           "views_sample": 12,
-          "likes": 6355.333333333333,
+          "likes": 6383.833333333333,
           "likes_sample": 12
         },
         "1y": {
           "uploads": 146,
-          "views": 247252.5205479452,
+          "views": 247524.698630137,
           "views_sample": 146,
-          "likes": 7386.335616438356,
+          "likes": 7389.191780821918,
           "likes_sample": 146
         },
         "all": null
@@ -2127,9 +2127,9 @@
         },
         "1y": {
           "uploads": 5,
-          "views": 4718748.0,
+          "views": 4723015.2,
           "views_sample": 5,
-          "likes": 73090.2,
+          "likes": 73130.4,
           "likes_sample": 5
         },
         "all": null
@@ -2153,37 +2153,37 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 686439.0,
+          "views": 734817.0,
           "views_sample": 1,
-          "likes": 23696.0,
+          "likes": 25166.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 5,
-          "views": 787198.4,
+          "views": 803734.0,
           "views_sample": 5,
-          "likes": 20714.0,
+          "likes": 21163.6,
           "likes_sample": 5
         },
         "1y": {
           "uploads": 33,
-          "views": 2356319.121212121,
+          "views": 2365450.5454545454,
           "views_sample": 33,
-          "likes": 71451.0303030303,
+          "likes": 71718.78787878787,
           "likes_sample": 33
         },
         "all": {
           "uploads": 399,
-          "views": 3801047.604010025,
+          "views": 3802123.664160401,
           "views_sample": 399,
-          "likes": 148893.3558897243,
+          "likes": 148921.13032581453,
           "likes_sample": 399
         }
       }
     },
     {
       "channel_id": "UCJbYdyufHR-cxOuY96KIoqA",
-      "subscribers": 8280000,
+      "subscribers": 8290000,
       "featured": {
         "videoId": "FOn7eGt1z0w",
         "title": "AMP STORAGE WARS 2",
@@ -2191,39 +2191,39 @@
       },
       "windows": {
         "1d": {
-          "uploads": 1,
-          "views": 930878.0,
-          "views_sample": 1,
-          "likes": 13793.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "7d": {
           "uploads": 2,
-          "views": 2686401.0,
+          "views": 3121328.0,
           "views_sample": 2,
-          "likes": 55416.0,
+          "likes": 61077.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 4,
-          "views": 2327373.0,
+          "views": 2549307.25,
           "views_sample": 4,
-          "likes": 52440.5,
+          "likes": 55362.0,
           "likes_sample": 4
         },
         "1y": {
-          "uploads": 55,
-          "views": 5871471.018181819,
-          "views_sample": 55,
-          "likes": 142611.96363636362,
-          "likes_sample": 55
+          "uploads": 56,
+          "views": 5864775.285714285,
+          "views_sample": 56,
+          "likes": 142884.67857142858,
+          "likes_sample": 56
         },
         "all": {
-          "uploads": 245,
-          "views": 6195691.355102041,
-          "views_sample": 245,
-          "likes": 164583.45714285714,
-          "likes_sample": 245
+          "uploads": 246,
+          "views": 6193137.886178861,
+          "views_sample": 246,
+          "likes": 164555.5406504065,
+          "likes_sample": 246
         }
       }
     },
@@ -2245,30 +2245,30 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 164789.0,
+          "views": 166209.0,
           "views_sample": 1,
-          "likes": 8215.0,
+          "likes": 8293.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 1,
-          "views": 164789.0,
+          "views": 166209.0,
           "views_sample": 1,
-          "likes": 8215.0,
+          "likes": 8293.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 4,
-          "views": 319922.75,
+          "views": 320389.75,
           "views_sample": 4,
-          "likes": 12168.75,
+          "likes": 12189.0,
           "likes_sample": 4
         },
         "all": {
           "uploads": 146,
-          "views": 4598217.417808219,
+          "views": 4598952.876712329,
           "views_sample": 146,
-          "likes": 50530.54109589041,
+          "likes": 50534.21232876712,
           "likes_sample": 146
         }
       }
@@ -2305,16 +2305,16 @@
         },
         "1y": {
           "uploads": 30,
-          "views": 1744163.7333333334,
+          "views": 1747531.6333333333,
           "views_sample": 30,
-          "likes": 35268.4,
+          "likes": 35295.23333333333,
           "likes_sample": 30
         },
         "all": {
           "uploads": 384,
-          "views": 8424000.247395834,
+          "views": 8424781.674479166,
           "views_sample": 384,
-          "likes": 116108.71614583333,
+          "likes": 116112.61197916667,
           "likes_sample": 384
         }
       }
@@ -2330,23 +2330,23 @@
       "windows": {
         "1d": {
           "uploads": 3,
-          "views": 239761.33333333334,
+          "views": 125130.0,
           "views_sample": 3,
-          "likes": 5323.333333333333,
+          "likes": 3518.0,
           "likes_sample": 3
         },
         "7d": {
           "uploads": 24,
-          "views": 591327.9166666666,
+          "views": 575777.4583333334,
           "views_sample": 24,
-          "likes": 11057.791666666666,
+          "likes": 10770.958333333334,
           "likes_sample": 24
         },
         "30d": {
           "uploads": 99,
-          "views": 859374.8181818182,
+          "views": 831454.6363636364,
           "views_sample": 99,
-          "likes": 18337.424242424244,
+          "likes": 18001.050505050505,
           "likes_sample": 99
         },
         "1y": null,
@@ -2357,30 +2357,30 @@
       "channel_id": "UCLqH-U2TXzj1h7lyYQZLNQQ",
       "subscribers": 2450000,
       "featured": {
-        "videoId": "SQYjnusxP2g",
-        "title": "My Beef With Joe Bartolozzi",
-        "publishedAt": "2026-12-12T16:00:28+00:00"
+        "videoId": "_ydns1vSnHI",
+        "title": "Steroids Did This.",
+        "publishedAt": "2026-12-13T20:01:31+00:00"
       },
       "windows": {
         "1d": {
           "uploads": 1,
-          "views": 220950.0,
+          "views": 8886.0,
           "views_sample": 1,
-          "likes": 4138.0,
+          "likes": 451.0,
           "likes_sample": 1
         },
         "7d": {
-          "uploads": 9,
-          "views": 183449.55555555556,
-          "views_sample": 9,
-          "likes": 2705.4444444444443,
-          "likes_sample": 9
+          "uploads": 10,
+          "views": 173092.4,
+          "views_sample": 10,
+          "likes": 2588.3,
+          "likes_sample": 10
         },
         "30d": {
           "uploads": 41,
-          "views": 269572.53658536583,
+          "views": 267467.7073170732,
           "views_sample": 41,
-          "likes": 3629.9268292682927,
+          "likes": 3608.8536585365855,
           "likes_sample": 41
         },
         "1y": null,
@@ -2426,9 +2426,9 @@
         },
         "all": {
           "uploads": 137,
-          "views": 61377597.73722628,
+          "views": 61380754.94890511,
           "views_sample": 137,
-          "likes": 1052995.1605839415,
+          "likes": 1052999.8832116788,
           "likes_sample": 137
         }
       }
@@ -2451,23 +2451,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 4778766.0,
+          "views": 4886798.5,
           "views_sample": 2,
-          "likes": 121024.0,
+          "likes": 123409.5,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 8,
-          "views": 8657435.625,
+          "views": 8714558.875,
           "views_sample": 8,
-          "likes": 148770.625,
+          "likes": 149751.125,
           "likes_sample": 8
         },
         "1y": {
           "uploads": 89,
-          "views": 9605788.04494382,
+          "views": 9616095.674157303,
           "views_sample": 89,
-          "likes": 216429.93258426967,
+          "likes": 216571.77528089887,
           "likes_sample": 89
         },
         "all": null
@@ -2483,31 +2483,31 @@
       },
       "windows": {
         "1d": {
-          "uploads": 1,
-          "views": 94978.0,
-          "views_sample": 1,
-          "likes": 2381.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "7d": {
           "uploads": 2,
-          "views": 139237.0,
+          "views": 194922.0,
           "views_sample": 2,
-          "likes": 7974.0,
+          "likes": 9272.5,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 8,
-          "views": 1009529.125,
+          "views": 1030315.125,
           "views_sample": 8,
-          "likes": 35412.875,
+          "likes": 35989.875,
           "likes_sample": 8
         },
         "1y": {
           "uploads": 111,
-          "views": 2419570.4414414414,
+          "views": 2422299.900900901,
           "views_sample": 111,
-          "likes": 81036.60360360361,
+          "likes": 81106.36936936936,
           "likes_sample": 111
         },
         "all": null
@@ -2530,31 +2530,31 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 1,
-          "views": 12500.0,
-          "views_sample": 1,
-          "likes": 712.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "30d": {
           "uploads": 2,
-          "views": 10273.5,
+          "views": 10490.5,
           "views_sample": 2,
-          "likes": 460.5,
+          "likes": 471.0,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 23,
-          "views": 45491.17391304348,
+          "views": 45523.86956521739,
           "views_sample": 23,
-          "likes": 928.1739130434783,
+          "likes": 929.1304347826087,
           "likes_sample": 23
         },
         "all": {
           "uploads": 143,
-          "views": 62962.51748251748,
+          "views": 62970.67832167832,
           "views_sample": 143,
-          "likes": 2407.6993006993007,
+          "likes": 2407.8811188811187,
           "likes_sample": 143
         }
       }
@@ -2591,7 +2591,7 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 5270.0,
+          "views": 5276.0,
           "views_sample": 1,
           "likes": 106.0,
           "likes_sample": 1
@@ -2638,9 +2638,9 @@
         },
         "all": {
           "uploads": 201,
-          "views": 374349.17412935325,
+          "views": 374350.60696517414,
           "views_sample": 201,
-          "likes": 12424.348258706468,
+          "likes": 12424.139303482587,
           "likes_sample": 201
         }
       }
@@ -2684,9 +2684,9 @@
         },
         "all": {
           "uploads": 38,
-          "views": 6406253.02631579,
+          "views": 6407103.842105263,
           "views_sample": 38,
-          "likes": 88769.92105263157,
+          "likes": 88771.86842105263,
           "likes_sample": 38
         }
       }
@@ -2723,16 +2723,16 @@
         },
         "1y": {
           "uploads": 5,
-          "views": 462946.6,
+          "views": 463198.4,
           "views_sample": 5,
-          "likes": 13698.8,
+          "likes": 13702.6,
           "likes_sample": 5
         },
         "all": {
           "uploads": 166,
-          "views": 19346278.789156627,
+          "views": 19347034.662650604,
           "views_sample": 166,
-          "likes": 179547.1686746988,
+          "likes": 179548.43373493975,
           "likes_sample": 166
         }
       }
@@ -2742,36 +2742,36 @@
       "subscribers": 18100000,
       "featured": {
         "videoId": "zBAWeMYsje4",
-        "title": "I Secretly Lived in Mr Beast's House!",
+        "title": "I Stole From Famous YouTubers!",
         "publishedAt": "2026-12-12T18:18:55+00:00"
       },
       "windows": {
         "1d": {
-          "uploads": 1,
-          "views": 161467.0,
-          "views_sample": 1,
-          "likes": 3392.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "7d": {
           "uploads": 3,
-          "views": 1692920.6666666667,
+          "views": 1724204.3333333333,
           "views_sample": 3,
-          "likes": 30453.0,
+          "likes": 30923.0,
           "likes_sample": 3
         },
         "30d": {
           "uploads": 5,
-          "views": 1713968.4,
+          "views": 1739330.0,
           "views_sample": 5,
-          "likes": 33148.0,
+          "likes": 33551.8,
           "likes_sample": 5
         },
         "1y": {
           "uploads": 40,
-          "views": 3025263.9,
+          "views": 3031828.975,
           "views_sample": 40,
-          "likes": 29998.725,
+          "likes": 30069.925,
           "likes_sample": 40
         },
         "all": null
@@ -2788,30 +2788,30 @@
       "windows": {
         "1d": {
           "uploads": 1,
-          "views": 325152.0,
+          "views": 197409.0,
           "views_sample": 1,
-          "likes": 5923.0,
+          "likes": 5646.0,
           "likes_sample": 1
         },
         "7d": {
-          "uploads": 5,
-          "views": 1662628.0,
-          "views_sample": 5,
-          "likes": 40700.0,
-          "likes_sample": 5
+          "uploads": 6,
+          "views": 1489783.0,
+          "views_sample": 6,
+          "likes": 36694.166666666664,
+          "likes_sample": 6
         },
         "30d": {
-          "uploads": 24,
-          "views": 3046979.6666666665,
-          "views_sample": 24,
-          "likes": 44093.0,
-          "likes_sample": 24
+          "uploads": 25,
+          "views": 2957148.24,
+          "views_sample": 25,
+          "likes": 43070.96,
+          "likes_sample": 25
         },
         "1y": {
           "uploads": 175,
-          "views": 8275942.182857143,
+          "views": 8273013.051428571,
           "views_sample": 175,
-          "likes": 102478.38857142857,
+          "likes": 102349.30285714286,
           "likes_sample": 175
         },
         "all": null
@@ -2849,9 +2849,9 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 59903.0,
+          "views": 59959.0,
           "views_sample": 1,
-          "likes": 1718.0,
+          "likes": 1722.0,
           "likes_sample": 1
         },
         "all": null
@@ -2896,9 +2896,9 @@
         },
         "all": {
           "uploads": 80,
-          "views": 32858678.175,
+          "views": 32861544.05,
           "views_sample": 80,
-          "likes": 321650.2625,
+          "likes": 321658.2375,
           "likes_sample": 80
         }
       }
@@ -2921,24 +2921,24 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 293514.5,
+          "views": 295800.5,
           "views_sample": 2,
-          "likes": 3799.5,
+          "likes": 3816.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 14,
-          "views": 338518.71428571426,
+          "views": 339524.71428571426,
           "views_sample": 14,
-          "likes": 4469.0,
+          "likes": 4480.071428571428,
           "likes_sample": 14
         },
         "1y": {
-          "uploads": 251,
-          "views": 235976.5737051793,
-          "views_sample": 251,
-          "likes": 5343.0796812749,
-          "likes_sample": 251
+          "uploads": 250,
+          "views": 236942.664,
+          "views_sample": 250,
+          "likes": 5362.972,
+          "likes_sample": 250
         },
         "all": null
       }
@@ -2968,23 +2968,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 1966537.0,
+          "views": 1971723.0,
           "views_sample": 1,
-          "likes": 42305.0,
+          "likes": 42386.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 91,
-          "views": 6240593.153846154,
+          "views": 6241619.142857143,
           "views_sample": 91,
-          "likes": 219301.0,
+          "likes": 219308.4065934066,
           "likes_sample": 91
         },
         "all": {
           "uploads": 308,
-          "views": 14681775.87012987,
+          "views": 14682373.220779222,
           "views_sample": 308,
-          "likes": 548887.6655844155,
+          "likes": 548882.8571428572,
           "likes_sample": 308
         }
       }
@@ -3014,23 +3014,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 386418.0,
+          "views": 387086.0,
           "views_sample": 1,
-          "likes": 7751.0,
+          "likes": 7764.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 25,
-          "views": 477012.96,
+          "views": 477169.0,
           "views_sample": 25,
-          "likes": 16276.84,
+          "likes": 16278.6,
           "likes_sample": 25
         },
         "all": {
           "uploads": 321,
-          "views": 1881531.921875,
+          "views": 1881585.29375,
           "views_sample": 320,
-          "likes": 39998.13395638629,
+          "likes": 39998.230529595014,
           "likes_sample": 321
         }
       }
@@ -3045,25 +3045,25 @@
       },
       "windows": {
         "1d": {
-          "uploads": 1,
-          "views": 111513.0,
-          "views_sample": 1,
-          "likes": 1307.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "7d": {
           "uploads": 16,
-          "views": 93687.0625,
+          "views": 95055.4375,
           "views_sample": 16,
-          "likes": 1087.875,
+          "likes": 1100.125,
           "likes_sample": 16
         },
         "30d": {
-          "uploads": 98,
-          "views": 113544.37755102041,
-          "views_sample": 98,
-          "likes": 1304.2061855670104,
-          "likes_sample": 97
+          "uploads": 96,
+          "views": 114680.375,
+          "views_sample": 96,
+          "likes": 1314.578947368421,
+          "likes_sample": 95
         },
         "1y": null,
         "all": null
@@ -3086,24 +3086,24 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 4,
-          "views": 460844.25,
-          "views_sample": 4,
-          "likes": 5348.5,
-          "likes_sample": 4
+          "uploads": 3,
+          "views": 275683.3333333333,
+          "views_sample": 3,
+          "likes": 3541.6666666666665,
+          "likes_sample": 3
         },
         "30d": {
           "uploads": 14,
-          "views": 269986.5,
+          "views": 270968.64285714284,
           "views_sample": 14,
-          "likes": 3507.3571428571427,
+          "likes": 3517.6428571428573,
           "likes_sample": 14
         },
         "1y": {
           "uploads": 305,
-          "views": 271327.56721311476,
+          "views": 271389.1540983607,
           "views_sample": 305,
-          "likes": 5002.301639344262,
+          "likes": 5003.026229508197,
           "likes_sample": 305
         },
         "all": null
@@ -3111,7 +3111,7 @@
     },
     {
       "channel_id": "UCV9dV3DcAZWGnT2yFNKxStA",
-      "subscribers": 670000,
+      "subscribers": 671000,
       "featured": {
         "videoId": "sru3iui0kNs",
         "title": "This Rematch Got Personal at Bandon Trails (2v2 Shamble)",
@@ -3127,30 +3127,30 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 8377.0,
+          "views": 8983.0,
           "views_sample": 1,
-          "likes": 488.0,
+          "likes": 522.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 5,
-          "views": 48930.6,
+          "views": 49204.4,
           "views_sample": 5,
-          "likes": 1129.6,
+          "likes": 1138.0,
           "likes_sample": 5
         },
         "1y": {
           "uploads": 41,
-          "views": 294684.53658536583,
+          "views": 294794.9512195122,
           "views_sample": 41,
-          "likes": 5808.878048780488,
+          "likes": 5810.390243902439,
           "likes_sample": 41
         },
         "all": {
           "uploads": 41,
-          "views": 294684.53658536583,
+          "views": 294794.9512195122,
           "views_sample": 41,
-          "likes": 5808.878048780488,
+          "likes": 5810.390243902439,
           "likes_sample": 41
         }
       }
@@ -3179,24 +3179,24 @@
           "likes_sample": 0
         },
         "30d": {
-          "uploads": 5,
-          "views": 559651.2,
-          "views_sample": 5,
-          "likes": 11452.4,
-          "likes_sample": 5
+          "uploads": 4,
+          "views": 686111.5,
+          "views_sample": 4,
+          "likes": 13624.5,
+          "likes_sample": 4
         },
         "1y": {
           "uploads": 34,
-          "views": 795170.5588235294,
+          "views": 796904.8529411765,
           "views_sample": 34,
-          "likes": 12392.176470588236,
+          "likes": 12406.411764705883,
           "likes_sample": 34
         },
         "all": {
           "uploads": 163,
-          "views": 11038084.441717792,
+          "views": 11039152.840490798,
           "views_sample": 163,
-          "likes": 98965.83435582822,
+          "likes": 98970.50306748466,
           "likes_sample": 163
         }
       }
@@ -3233,9 +3233,9 @@
         },
         "1y": {
           "uploads": 36,
-          "views": 1074553.2222222222,
+          "views": 1074645.75,
           "views_sample": 36,
-          "likes": 24906.444444444445,
+          "likes": 24906.333333333332,
           "likes_sample": 36
         },
         "all": null
@@ -3273,16 +3273,16 @@
         },
         "1y": {
           "uploads": 11,
-          "views": 3419637.4545454546,
+          "views": 3421745.909090909,
           "views_sample": 11,
-          "likes": 79272.0,
+          "likes": 79285.72727272728,
           "likes_sample": 11
         },
         "all": {
           "uploads": 92,
-          "views": 23588945.608695652,
+          "views": 23593885.72826087,
           "views_sample": 92,
-          "likes": 265138.04347826086,
+          "likes": 265156.5869565217,
           "likes_sample": 92
         }
       }
@@ -3298,23 +3298,23 @@
       "windows": {
         "1d": {
           "uploads": 2,
-          "views": 2066.5,
+          "views": 2913.5,
           "views_sample": 2,
-          "likes": 20.5,
+          "likes": 28.0,
           "likes_sample": 2
         },
         "7d": {
-          "uploads": 15,
-          "views": 5719.266666666666,
-          "views_sample": 15,
-          "likes": 50.4,
-          "likes_sample": 15
+          "uploads": 14,
+          "views": 5281.214285714285,
+          "views_sample": 14,
+          "likes": 47.642857142857146,
+          "likes_sample": 14
         },
         "30d": {
           "uploads": 49,
-          "views": 16824.79591836735,
+          "views": 16887.530612244896,
           "views_sample": 49,
-          "likes": 219.6734693877551,
+          "likes": 220.0408163265306,
           "likes_sample": 49
         },
         "1y": null,
@@ -3346,16 +3346,16 @@
         },
         "30d": {
           "uploads": 3,
-          "views": 2049449.3333333333,
+          "views": 2056339.0,
           "views_sample": 3,
-          "likes": 29625.666666666668,
+          "likes": 29682.0,
           "likes_sample": 3
         },
         "1y": {
           "uploads": 163,
-          "views": 2275262.472392638,
+          "views": 2276556.582822086,
           "views_sample": 163,
-          "likes": 67469.1717791411,
+          "likes": 67506.15950920245,
           "likes_sample": 163
         },
         "all": null
@@ -3366,7 +3366,7 @@
       "subscribers": 10600000,
       "featured": {
         "videoId": "J8w1KKg1K7M",
-        "title": "THE BEST FOOTBALL GAME SHOW ON YOUTUBE!",
+        "title": "DO PREMIER LEAGUE PLAYERS ACTUALLY KNOW FOOTBALL?",
         "publishedAt": "2026-12-10T19:05:01+00:00"
       },
       "windows": {
@@ -3378,25 +3378,25 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 2,
-          "views": 691371.0,
-          "views_sample": 2,
-          "likes": 17381.5,
-          "likes_sample": 2
+          "uploads": 1,
+          "views": 498292.0,
+          "views_sample": 1,
+          "likes": 9327.0,
+          "likes_sample": 1
         },
         "30d": {
           "uploads": 10,
-          "views": 478100.5,
+          "views": 481769.3,
           "views_sample": 10,
-          "likes": 10485.0,
+          "likes": 10534.6,
           "likes_sample": 10
         },
         "1y": {
-          "uploads": 177,
-          "views": 998520.1129943503,
-          "views_sample": 177,
-          "likes": 25463.5197740113,
-          "likes_sample": 177
+          "uploads": 176,
+          "views": 983385.3465909091,
+          "views_sample": 176,
+          "likes": 25084.090909090908,
+          "likes_sample": 176
         },
         "all": null
       }
@@ -3419,23 +3419,23 @@
         },
         "7d": {
           "uploads": 17,
-          "views": 7528426.470588235,
+          "views": 7634351.94117647,
           "views_sample": 17,
-          "likes": 157765.70588235295,
+          "likes": 159744.64705882352,
           "likes_sample": 17
         },
         "30d": {
           "uploads": 35,
-          "views": 10173070.257142857,
+          "views": 10230106.342857143,
           "views_sample": 35,
-          "likes": 179077.91428571427,
+          "likes": 180101.17142857143,
           "likes_sample": 35
         },
         "1y": {
           "uploads": 337,
-          "views": 12711848.207715133,
+          "views": 12726900.566765578,
           "views_sample": 337,
-          "likes": 296373.97922848666,
+          "likes": 296575.0,
           "likes_sample": 337
         },
         "all": null
@@ -3452,30 +3452,30 @@
       "windows": {
         "1d": {
           "uploads": 1,
-          "views": 49598.0,
+          "views": 77391.0,
           "views_sample": 1,
-          "likes": 1703.0,
+          "likes": 2532.0,
           "likes_sample": 1
         },
         "7d": {
           "uploads": 6,
-          "views": 196837.33333333334,
+          "views": 204499.5,
           "views_sample": 6,
-          "likes": 4224.0,
+          "likes": 4448.166666666667,
           "likes_sample": 6
         },
         "30d": {
-          "uploads": 32,
-          "views": 170677.90625,
-          "views_sample": 32,
-          "likes": 2831.0625,
-          "likes_sample": 32
+          "uploads": 31,
+          "views": 171635.12903225806,
+          "views_sample": 31,
+          "likes": 2801.4193548387098,
+          "likes_sample": 31
         },
         "1y": {
           "uploads": 310,
-          "views": 250843.3064516129,
+          "views": 251064.86774193548,
           "views_sample": 310,
-          "likes": 5801.377419354839,
+          "likes": 5806.767741935484,
           "likes_sample": 310
         },
         "all": null
@@ -3491,31 +3491,31 @@
       },
       "windows": {
         "1d": {
-          "uploads": 1,
-          "views": 13134703.0,
-          "views_sample": 1,
-          "likes": 228973.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "7d": {
           "uploads": 1,
-          "views": 13134703.0,
+          "views": 18957757.0,
           "views_sample": 1,
-          "likes": 228973.0,
+          "likes": 290394.0,
           "likes_sample": 1
         },
         "30d": {
-          "uploads": 9,
-          "views": 68092244.44444445,
-          "views_sample": 9,
-          "likes": 1082329.888888889,
-          "likes_sample": 9
+          "uploads": 8,
+          "views": 71681291.375,
+          "views_sample": 8,
+          "likes": 1158542.75,
+          "likes_sample": 8
         },
         "1y": {
           "uploads": 92,
-          "views": 252750492.39130434,
+          "views": 253043502.8043478,
           "views_sample": 92,
-          "likes": 3141883.586956522,
+          "likes": 3144327.7934782607,
           "likes_sample": 92
         },
         "all": null
@@ -3539,23 +3539,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 83530.0,
+          "views": 84787.0,
           "views_sample": 1,
-          "likes": 896.0,
+          "likes": 916.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 4,
-          "views": 90571.75,
+          "views": 91033.25,
           "views_sample": 4,
-          "likes": 983.5,
+          "likes": 989.25,
           "likes_sample": 4
         },
         "1y": {
           "uploads": 67,
-          "views": 110790.80597014926,
+          "views": 110880.3880597015,
           "views_sample": 67,
-          "likes": 2863.7611940298507,
+          "likes": 2864.805970149254,
           "likes_sample": 67
         },
         "all": null
@@ -3565,37 +3565,37 @@
       "channel_id": "UCXGgrKt94gR6lmN4aN3mYTg",
       "subscribers": 5880000,
       "featured": {
-        "videoId": "EQAg9Tqgk1U",
-        "title": "Fine Apple, You Win",
-        "publishedAt": "2026-12-11T16:01:30+00:00"
+        "videoId": "3soVVFGOs0A",
+        "title": "I Bought Even MORE 0 Star Tech...",
+        "publishedAt": "2026-12-13T17:01:33+00:00"
       },
       "windows": {
         "1d": {
           "uploads": 1,
-          "views": 20374.0,
+          "views": 115460.0,
           "views_sample": 1,
-          "likes": 707.0,
+          "likes": 2946.0,
           "likes_sample": 1
         },
         "7d": {
           "uploads": 8,
-          "views": 120726.25,
+          "views": 82060.5,
           "views_sample": 8,
-          "likes": 2223.375,
+          "likes": 1851.5,
           "likes_sample": 8
         },
         "30d": {
           "uploads": 31,
-          "views": 297215.0,
+          "views": 295067.93548387097,
           "views_sample": 31,
-          "likes": 4859.741935483871,
+          "likes": 4872.419354838709,
           "likes_sample": 31
         },
         "1y": {
           "uploads": 366,
-          "views": 354259.40983606555,
+          "views": 354263.1338797814,
           "views_sample": 366,
-          "likes": 7650.407103825137,
+          "likes": 7644.128415300546,
           "likes_sample": 366
         },
         "all": null
@@ -3605,37 +3605,37 @@
       "channel_id": "UCXuqSBlHAE6Xw-yeJA0Tunw",
       "subscribers": 17000000,
       "featured": {
-        "videoId": "LE1G-j-CUIw",
-        "title": "I\u2019ve Seen the Future and the Future is GOOD",
-        "publishedAt": "2026-12-12T17:38:15+00:00"
+        "videoId": "2Dnj9Dw-lX0",
+        "title": "Costco Knows Something I Don't",
+        "publishedAt": "2026-12-13T17:00:15+00:00"
       },
       "windows": {
         "1d": {
           "uploads": 1,
-          "views": 744898.0,
+          "views": 523729.0,
           "views_sample": 1,
-          "likes": 11594.0,
+          "likes": 10914.0,
           "likes_sample": 1
         },
         "7d": {
           "uploads": 11,
-          "views": 1112967.5454545454,
+          "views": 1110312.2727272727,
           "views_sample": 11,
-          "likes": 17629.18181818182,
+          "likes": 18005.0,
           "likes_sample": 11
         },
         "30d": {
-          "uploads": 49,
-          "views": 1456241.3469387756,
-          "views_sample": 49,
-          "likes": 20737.38775510204,
-          "likes_sample": 49
+          "uploads": 48,
+          "views": 1472935.2708333333,
+          "views_sample": 48,
+          "likes": 20907.75,
+          "likes_sample": 48
         },
         "1y": {
           "uploads": 389,
-          "views": 1768077.326478149,
+          "views": 1765157.7866323907,
           "views_sample": 389,
-          "likes": 40367.987146529566,
+          "likes": 40278.92802056555,
           "likes_sample": 389
         },
         "all": null
@@ -3659,30 +3659,30 @@
         },
         "7d": {
           "uploads": 3,
-          "views": 4387423.666666667,
+          "views": 5045255.333333333,
           "views_sample": 3,
-          "likes": 72871.66666666667,
+          "likes": 80686.0,
           "likes_sample": 3
         },
         "30d": {
-          "uploads": 9,
-          "views": 9618161.888888888,
-          "views_sample": 9,
-          "likes": 89346.77777777778,
-          "likes_sample": 9
+          "uploads": 8,
+          "views": 10753807.625,
+          "views_sample": 8,
+          "likes": 97668.25,
+          "likes_sample": 8
         },
         "1y": {
           "uploads": 44,
-          "views": 25083216.295454547,
+          "views": 25173252.75,
           "views_sample": 44,
-          "likes": 275902.63636363635,
+          "likes": 276601.7727272727,
           "likes_sample": 44
         },
         "all": {
           "uploads": 285,
-          "views": 74317176.45964912,
+          "views": 74347695.07368422,
           "views_sample": 285,
-          "likes": 1519936.4842105263,
+          "likes": 1520069.9719298244,
           "likes_sample": 285
         }
       }
@@ -3705,24 +3705,24 @@
         },
         "7d": {
           "uploads": 5,
-          "views": 226977.2,
+          "views": 236820.8,
           "views_sample": 5,
-          "likes": 2774.4,
+          "likes": 2850.0,
           "likes_sample": 5
         },
         "30d": {
-          "uploads": 32,
-          "views": 361547.71875,
-          "views_sample": 32,
-          "likes": 9961.90625,
-          "likes_sample": 32
+          "uploads": 30,
+          "views": 347276.8333333333,
+          "views_sample": 30,
+          "likes": 9862.8,
+          "likes_sample": 30
         },
         "1y": {
-          "uploads": 390,
-          "views": 464071.6461538462,
-          "views_sample": 390,
-          "likes": 7492.833333333333,
-          "likes_sample": 390
+          "uploads": 388,
+          "views": 462109.48195876286,
+          "views_sample": 388,
+          "likes": 7495.417525773196,
+          "likes_sample": 388
         },
         "all": null
       }
@@ -3752,16 +3752,16 @@
         },
         "30d": {
           "uploads": 15,
-          "views": 1826236.0,
+          "views": 1833114.2,
           "views_sample": 15,
-          "likes": 35553.0,
+          "likes": 35658.666666666664,
           "likes_sample": 15
         },
         "1y": {
           "uploads": 88,
-          "views": 2221525.965909091,
+          "views": 2223100.522727273,
           "views_sample": 88,
-          "likes": 73450.11363636363,
+          "likes": 73471.52272727272,
           "likes_sample": 88
         },
         "all": null
@@ -3799,16 +3799,16 @@
         },
         "1y": {
           "uploads": 4,
-          "views": 1683889.5,
+          "views": 1684041.5,
           "views_sample": 4,
-          "likes": 158173.25,
+          "likes": 158174.25,
           "likes_sample": 4
         },
         "all": {
           "uploads": 21,
-          "views": 3478318.8095238097,
+          "views": 3478402.380952381,
           "views_sample": 21,
-          "likes": 293530.3333333333,
+          "likes": 293528.38095238095,
           "likes_sample": 21
         }
       }
@@ -3831,23 +3831,23 @@
         },
         "7d": {
           "uploads": 6,
-          "views": 219557.0,
+          "views": 229867.0,
           "views_sample": 6,
-          "likes": 4036.8333333333335,
+          "likes": 4148.166666666667,
           "likes_sample": 6
         },
         "30d": {
-          "uploads": 23,
-          "views": 262176.8695652174,
-          "views_sample": 23,
-          "likes": 4909.478260869565,
-          "likes_sample": 23
+          "uploads": 22,
+          "views": 270618.45454545453,
+          "views_sample": 22,
+          "likes": 5013.409090909091,
+          "likes_sample": 22
         },
         "1y": {
           "uploads": 222,
-          "views": 311283.7027027027,
+          "views": 311653.0585585586,
           "views_sample": 222,
-          "likes": 8830.657657657657,
+          "likes": 8834.990990990991,
           "likes_sample": 222
         },
         "all": null
@@ -3931,16 +3931,16 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 304649.0,
+          "views": 305254.0,
           "views_sample": 1,
-          "likes": 12625.0,
+          "likes": 12640.0,
           "likes_sample": 1
         },
         "all": {
           "uploads": 57,
-          "views": 18593894.9122807,
+          "views": 18594054.789473683,
           "views_sample": 57,
-          "likes": 324163.2807017544,
+          "likes": 324159.22807017545,
           "likes_sample": 57
         }
       }
@@ -3970,16 +3970,16 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 944409.0,
+          "views": 949778.0,
           "views_sample": 1,
-          "likes": 7022.0,
+          "likes": 7059.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 27,
-          "views": 386421.25925925927,
+          "views": 386809.22222222225,
           "views_sample": 27,
-          "likes": 7117.111111111111,
+          "likes": 7120.777777777777,
           "likes_sample": 27
         },
         "all": null
@@ -4003,23 +4003,23 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 3875773.0,
+          "views": 4033483.0,
           "views_sample": 2,
-          "likes": 21679.5,
+          "likes": 22741.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 6,
-          "views": 5309118.666666667,
+          "views": 5386763.166666667,
           "views_sample": 6,
-          "likes": 40383.833333333336,
+          "likes": 40885.833333333336,
           "likes_sample": 6
         },
         "1y": {
           "uploads": 92,
-          "views": 43202541.42391305,
+          "views": 43226402.18478261,
           "views_sample": 92,
-          "likes": 462068.1304347826,
+          "likes": 462136.60869565216,
           "likes_sample": 92
         },
         "all": null
@@ -4042,24 +4042,24 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 6,
-          "views": 387416.0,
-          "views_sample": 6,
-          "likes": 6217.0,
-          "likes_sample": 6
+          "uploads": 5,
+          "views": 382729.8,
+          "views_sample": 5,
+          "likes": 5895.0,
+          "likes_sample": 5
         },
         "30d": {
           "uploads": 30,
-          "views": 484870.9,
+          "views": 485690.43333333335,
           "views_sample": 30,
-          "likes": 6974.466666666666,
+          "likes": 6985.6,
           "likes_sample": 30
         },
         "1y": {
           "uploads": 308,
-          "views": 303424.2012987013,
+          "views": 303526.19155844155,
           "views_sample": 308,
-          "likes": 7082.477272727273,
+          "likes": 7083.821428571428,
           "likes_sample": 308
         },
         "all": null
@@ -4097,9 +4097,9 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 9863748.0,
+          "views": 9872287.0,
           "views_sample": 1,
-          "likes": 182455.0,
+          "likes": 182493.0,
           "likes_sample": 1
         },
         "all": null
@@ -4130,17 +4130,17 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 18636.0,
+          "views": 18892.0,
           "views_sample": 1,
-          "likes": 415.0,
+          "likes": 422.0,
           "likes_sample": 1
         },
         "1y": {
-          "uploads": 75,
-          "views": 1221059.7066666668,
-          "views_sample": 75,
-          "likes": 14490.386666666667,
-          "likes_sample": 75
+          "uploads": 74,
+          "views": 1213343.554054054,
+          "views_sample": 74,
+          "likes": 14498.918918918918,
+          "likes_sample": 74
         },
         "all": null
       }
@@ -4177,16 +4177,16 @@
         },
         "1y": {
           "uploads": 2,
-          "views": 300169.0,
+          "views": 300399.5,
           "views_sample": 2,
-          "likes": 12394.0,
+          "likes": 12398.0,
           "likes_sample": 2
         },
         "all": {
           "uploads": 93,
-          "views": 1155819.9892473118,
+          "views": 1155859.2258064516,
           "views_sample": 93,
-          "likes": 16987.90322580645,
+          "likes": 16987.720430107525,
           "likes_sample": 93
         }
       }
@@ -4216,23 +4216,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 161459.0,
+          "views": 162794.0,
           "views_sample": 1,
-          "likes": 6460.0,
+          "likes": 6482.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 21,
-          "views": 191459.04761904763,
+          "views": 191626.19047619047,
           "views_sample": 21,
-          "likes": 6109.285714285715,
+          "likes": 6113.238095238095,
           "likes_sample": 21
         },
         "all": {
           "uploads": 194,
-          "views": 14621930.164948454,
+          "views": 14622575.324742269,
           "views_sample": 194,
-          "likes": 139406.28350515463,
+          "likes": 139408.07731958764,
           "likes_sample": 194
         }
       }
@@ -4255,24 +4255,24 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 12577.5,
+          "views": 14482.0,
           "views_sample": 2,
-          "likes": 434.0,
+          "likes": 464.0,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 15,
-          "views": 80889.8,
+          "views": 82176.86666666667,
           "views_sample": 15,
-          "likes": 2090.133333333333,
+          "likes": 2120.6,
           "likes_sample": 15
         },
         "1y": {
-          "uploads": 237,
-          "views": 277779.9493670886,
-          "views_sample": 237,
-          "likes": 3182.4430379746836,
-          "likes_sample": 237
+          "uploads": 236,
+          "views": 279648.5720338983,
+          "views_sample": 236,
+          "likes": 3225.923728813559,
+          "likes_sample": 236
         },
         "all": null
       }
@@ -4301,24 +4301,24 @@
           "likes_sample": 0
         },
         "30d": {
-          "uploads": 1,
-          "views": 349014.0,
-          "views_sample": 1,
-          "likes": 14071.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "1y": {
           "uploads": 1,
-          "views": 349014.0,
+          "views": 349731.0,
           "views_sample": 1,
-          "likes": 14071.0,
+          "likes": 14077.0,
           "likes_sample": 1
         },
         "all": {
           "uploads": 211,
-          "views": 11832421.114285715,
+          "views": 11833682.885714285,
           "views_sample": 210,
-          "likes": 164274.7,
+          "likes": 164277.94761904763,
           "likes_sample": 210
         }
       }
@@ -4341,23 +4341,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 689002.0,
+          "views": 713287.0,
           "views_sample": 1,
-          "likes": 9383.0,
+          "likes": 9614.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 2,
-          "views": 351777.0,
+          "views": 363941.5,
           "views_sample": 2,
-          "likes": 4925.0,
+          "likes": 5041.0,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 60,
-          "views": 747401.2333333333,
+          "views": 748288.25,
           "views_sample": 60,
-          "likes": 20834.133333333335,
+          "likes": 20842.3,
           "likes_sample": 60
         },
         "all": null
@@ -4380,24 +4380,24 @@
           "likes_sample": 0
         },
         "7d": {
-          "uploads": 5,
-          "views": 376729.6,
-          "views_sample": 5,
-          "likes": 5182.0,
-          "likes_sample": 5
+          "uploads": 4,
+          "views": 401018.25,
+          "views_sample": 4,
+          "likes": 5294.5,
+          "likes_sample": 4
         },
         "30d": {
           "uploads": 21,
-          "views": 483206.04761904763,
+          "views": 486665.14285714284,
           "views_sample": 21,
-          "likes": 5944.0,
+          "likes": 5988.619047619048,
           "likes_sample": 21
         },
         "1y": {
           "uploads": 390,
-          "views": 273750.39331619535,
+          "views": 274055.5038560411,
           "views_sample": 389,
-          "likes": 5278.2307692307695,
+          "likes": 5281.430769230769,
           "likes_sample": 390
         },
         "all": null
@@ -4421,23 +4421,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 1098922.0,
+          "views": 1177073.0,
           "views_sample": 1,
-          "likes": 24489.0,
+          "likes": 27146.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 8,
-          "views": 433166.875,
+          "views": 443283.75,
           "views_sample": 8,
-          "likes": 7913.625,
+          "likes": 8249.0,
           "likes_sample": 8
         },
         "1y": {
           "uploads": 97,
-          "views": 734863.1752577319,
+          "views": 735795.1649484537,
           "views_sample": 97,
-          "likes": 16050.19587628866,
+          "likes": 16078.164948453608,
           "likes_sample": 97
         },
         "all": null
@@ -4461,24 +4461,24 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 120912.5,
+          "views": 123901.0,
           "views_sample": 2,
-          "likes": 2460.5,
+          "likes": 2502.5,
           "likes_sample": 2
         },
         "30d": {
-          "uploads": 14,
-          "views": 256377.7142857143,
-          "views_sample": 14,
-          "likes": 4381.214285714285,
-          "likes_sample": 14
+          "uploads": 13,
+          "views": 224304.61538461538,
+          "views_sample": 13,
+          "likes": 4221.2307692307695,
+          "likes_sample": 13
         },
         "1y": {
-          "uploads": 130,
-          "views": 280870.3923076923,
-          "views_sample": 130,
-          "likes": 7160.915384615385,
-          "likes_sample": 130
+          "uploads": 129,
+          "views": 281982.1782945736,
+          "views_sample": 129,
+          "likes": 7159.519379844961,
+          "likes_sample": 129
         },
         "all": null
       }
@@ -4494,30 +4494,30 @@
       "windows": {
         "1d": {
           "uploads": 1,
-          "views": 355068.0,
+          "views": 560274.0,
           "views_sample": 1,
-          "likes": 8689.0,
+          "likes": 12701.0,
           "likes_sample": 1
         },
         "7d": {
-          "uploads": 4,
-          "views": 459891.75,
-          "views_sample": 4,
-          "likes": 12181.5,
-          "likes_sample": 4
+          "uploads": 3,
+          "views": 361594.6666666667,
+          "views_sample": 3,
+          "likes": 7863.666666666667,
+          "likes_sample": 3
         },
         "30d": {
-          "uploads": 14,
-          "views": 908885.0,
-          "views_sample": 14,
-          "likes": 26902.571428571428,
-          "likes_sample": 14
+          "uploads": 13,
+          "views": 840912.3846153846,
+          "views_sample": 13,
+          "likes": 23431.076923076922,
+          "likes_sample": 13
         },
         "1y": {
           "uploads": 144,
-          "views": 725925.9930555555,
+          "views": 727665.5069444445,
           "views_sample": 144,
-          "likes": 25132.5625,
+          "likes": 25162.95138888889,
           "likes_sample": 144
         },
         "all": null
@@ -4562,9 +4562,9 @@
         },
         "all": {
           "uploads": 94,
-          "views": 32882467.44680851,
+          "views": 32884523.13829787,
           "views_sample": 94,
-          "likes": 328926.2340425532,
+          "likes": 328930.02127659577,
           "likes_sample": 94
         }
       }
@@ -4594,23 +4594,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 58584.0,
+          "views": 58852.0,
           "views_sample": 1,
-          "likes": 3091.0,
+          "likes": 3097.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 61,
-          "views": 216641.40983606558,
+          "views": 216697.0163934426,
           "views_sample": 61,
-          "likes": 5991.770491803279,
+          "likes": 5992.475409836065,
           "likes_sample": 61
         },
         "all": {
           "uploads": 150,
-          "views": 832282.1133333333,
+          "views": 832318.68,
           "views_sample": 150,
-          "likes": 32288.68666666667,
+          "likes": 32288.7,
           "likes_sample": 150
         }
       }
@@ -4647,9 +4647,9 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 2018333.0,
+          "views": 2018346.0,
           "views_sample": 1,
-          "likes": 13256.0,
+          "likes": 13255.0,
           "likes_sample": 1
         },
         "all": null
@@ -4687,16 +4687,16 @@
         },
         "1y": {
           "uploads": 31,
-          "views": 449623.6129032258,
+          "views": 449779.5806451613,
           "views_sample": 31,
-          "likes": 29945.0,
+          "likes": 29952.8064516129,
           "likes_sample": 31
         },
         "all": {
           "uploads": 211,
-          "views": 12452055.966824645,
+          "views": 12453451.10900474,
           "views_sample": 211,
-          "likes": 329401.9857142857,
+          "likes": 329405.3857142857,
           "likes_sample": 210
         }
       }
@@ -4726,16 +4726,16 @@
         },
         "30d": {
           "uploads": 5,
-          "views": 9092897.8,
+          "views": 9129620.0,
           "views_sample": 5,
-          "likes": 421936.2,
+          "likes": 422516.8,
           "likes_sample": 5
         },
         "1y": {
           "uploads": 8,
-          "views": 10594642.5,
+          "views": 10619351.625,
           "views_sample": 8,
-          "likes": 432468.25,
+          "likes": 432833.5,
           "likes_sample": 8
         },
         "all": null
@@ -4766,23 +4766,23 @@
         },
         "30d": {
           "uploads": 3,
-          "views": 10744.666666666666,
+          "views": 10772.666666666666,
           "views_sample": 3,
           "likes": 184.33333333333334,
           "likes_sample": 3
         },
         "1y": {
           "uploads": 69,
-          "views": 19601.014492753624,
+          "views": 19618.318840579712,
           "views_sample": 69,
-          "likes": 782.1739130434783,
+          "likes": 782.4782608695652,
           "likes_sample": 69
         },
         "all": {
           "uploads": 178,
-          "views": 142735.5617977528,
+          "views": 142754.46629213484,
           "views_sample": 178,
-          "likes": 2410.1573033707864,
+          "likes": 2410.3426966292136,
           "likes_sample": 178
         }
       }
@@ -4826,9 +4826,9 @@
         },
         "all": {
           "uploads": 189,
-          "views": 198549973.55555555,
+          "views": 198571456.74603173,
           "views_sample": 189,
-          "likes": 1312260.6137566138,
+          "likes": 1312285.1005291005,
           "likes_sample": 189
         }
       }
@@ -4865,16 +4865,16 @@
         },
         "1y": {
           "uploads": 85,
-          "views": 1024461.5647058823,
+          "views": 1025055.7294117647,
           "views_sample": 85,
-          "likes": 23833.858823529412,
+          "likes": 23841.45882352941,
           "likes_sample": 85
         },
         "all": {
           "uploads": 231,
-          "views": 4665291.796536797,
+          "views": 4665929.077922078,
           "views_sample": 231,
-          "likes": 69342.30735930736,
+          "likes": 69346.8051948052,
           "likes_sample": 231
         }
       }
@@ -4904,16 +4904,16 @@
         },
         "30d": {
           "uploads": 7,
-          "views": 142327.85714285713,
+          "views": 142906.42857142858,
           "views_sample": 7,
-          "likes": 1709.5714285714287,
+          "likes": 1716.0,
           "likes_sample": 7
         },
         "1y": {
           "uploads": 268,
-          "views": 88715.69029850746,
+          "views": 88765.50746268657,
           "views_sample": 268,
-          "likes": 2279.992537313433,
+          "likes": 2280.5932835820895,
           "likes_sample": 268
         },
         "all": null
@@ -4951,9 +4951,9 @@
         },
         "1y": {
           "uploads": 7,
-          "views": 176210.85714285713,
+          "views": 176273.2857142857,
           "views_sample": 7,
-          "likes": 4911.428571428572,
+          "likes": 4912.714285714285,
           "likes_sample": 7
         },
         "all": null
@@ -4984,23 +4984,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 171589.0,
+          "views": 172273.0,
           "views_sample": 1,
-          "likes": 7652.0,
+          "likes": 7671.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 25,
-          "views": 21336224.2,
+          "views": 21353192.12,
           "views_sample": 25,
-          "likes": 217490.72,
+          "likes": 217542.44,
           "likes_sample": 25
         },
         "all": {
           "uploads": 132,
-          "views": 169269547.43939394,
+          "views": 169284586.12878788,
           "views_sample": 132,
-          "likes": 1023620.4848484849,
+          "likes": 1023643.2954545454,
           "likes_sample": 132
         }
       }
@@ -5029,18 +5029,18 @@
           "likes_sample": 0
         },
         "30d": {
-          "uploads": 3,
-          "views": 494093.3333333333,
-          "views_sample": 3,
-          "likes": 8224.0,
-          "likes_sample": 3
+          "uploads": 2,
+          "views": 516122.0,
+          "views_sample": 2,
+          "likes": 7380.5,
+          "likes_sample": 2
         },
         "1y": {
-          "uploads": 189,
-          "views": 583097.925925926,
-          "views_sample": 189,
-          "likes": 11520.322751322752,
-          "likes_sample": 189
+          "uploads": 188,
+          "views": 581737.4361702128,
+          "views_sample": 188,
+          "likes": 11487.553191489362,
+          "likes_sample": 188
         },
         "all": null
       }
@@ -5070,16 +5070,16 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 10238141.0,
+          "views": 10272964.0,
           "views_sample": 1,
-          "likes": 146914.0,
+          "likes": 147061.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 20,
-          "views": 9835019.35,
+          "views": 9846350.5,
           "views_sample": 20,
-          "likes": 154936.7,
+          "likes": 154976.3,
           "likes_sample": 20
         },
         "all": null
@@ -5124,9 +5124,9 @@
         },
         "all": {
           "uploads": 25,
-          "views": 30268695.12,
+          "views": 30273648.72,
           "views_sample": 25,
-          "likes": 251174.52,
+          "likes": 251188.8,
           "likes_sample": 25
         }
       }
@@ -5149,30 +5149,30 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 874568.0,
+          "views": 887249.0,
           "views_sample": 1,
-          "likes": 19460.0,
+          "likes": 19634.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 2,
-          "views": 1420268.5,
+          "views": 1428969.5,
           "views_sample": 2,
-          "likes": 27214.0,
+          "likes": 27329.0,
           "likes_sample": 2
         },
         "1y": {
           "uploads": 40,
-          "views": 2923722.45,
+          "views": 2924398.8,
           "views_sample": 40,
-          "likes": 75181.9,
+          "likes": 75189.075,
           "likes_sample": 40
         },
         "all": {
           "uploads": 83,
-          "views": 3764799.493975904,
+          "views": 3765217.1325301207,
           "views_sample": 83,
-          "likes": 147250.4096385542,
+          "likes": 147252.53012048194,
           "likes_sample": 83
         }
       }
@@ -5188,23 +5188,23 @@
       "windows": {
         "1d": {
           "uploads": 2,
-          "views": 199078.5,
+          "views": 366337.5,
           "views_sample": 2,
-          "likes": 2765.0,
+          "likes": 8109.0,
           "likes_sample": 2
         },
         "7d": {
-          "uploads": 15,
-          "views": 736287.6,
-          "views_sample": 15,
-          "likes": 12616.133333333333,
-          "likes_sample": 15
+          "uploads": 14,
+          "views": 765018.4285714285,
+          "views_sample": 14,
+          "likes": 14514.857142857143,
+          "likes_sample": 14
         },
         "30d": {
           "uploads": 72,
-          "views": 1459278.5277777778,
+          "views": 1470465.9444444445,
           "views_sample": 72,
-          "likes": 30971.5,
+          "likes": 31260.694444444445,
           "likes_sample": 72
         },
         "1y": null,
@@ -5229,30 +5229,30 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 793652.0,
+          "views": 810105.0,
           "views_sample": 1,
-          "likes": 29465.0,
+          "likes": 29672.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 1,
-          "views": 793652.0,
+          "views": 810105.0,
           "views_sample": 1,
-          "likes": 29465.0,
+          "likes": 29672.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 23,
-          "views": 4101733.347826087,
+          "views": 4104023.1739130435,
           "views_sample": 23,
-          "likes": 74511.95652173914,
+          "likes": 74526.86956521739,
           "likes_sample": 23
         },
         "all": {
           "uploads": 43,
-          "views": 7960527.465116279,
+          "views": 7962255.558139535,
           "views_sample": 43,
-          "likes": 178783.55813953487,
+          "likes": 178793.7441860465,
           "likes_sample": 43
         }
       }
@@ -5289,16 +5289,16 @@
         },
         "1y": {
           "uploads": 4,
-          "views": 3574887.0,
+          "views": 3576112.5,
           "views_sample": 4,
-          "likes": 142632.5,
+          "likes": 142643.5,
           "likes_sample": 4
         },
         "all": {
           "uploads": 113,
-          "views": 13480922.053097345,
+          "views": 13481936.867256638,
           "views_sample": 113,
-          "likes": 336937.03603603604,
+          "likes": 336938.7837837838,
           "likes_sample": 111
         }
       }
@@ -5342,9 +5342,9 @@
         },
         "all": {
           "uploads": 43,
-          "views": 285266723.9285714,
+          "views": 285284694.52380955,
           "views_sample": 42,
-          "likes": 1458991.9767441861,
+          "likes": 1459010.7674418604,
           "likes_sample": 43
         }
       }
@@ -5359,31 +5359,31 @@
       },
       "windows": {
         "1d": {
-          "uploads": 1,
-          "views": 311083.0,
-          "views_sample": 1,
-          "likes": 1310.0,
-          "likes_sample": 1
+          "uploads": 0,
+          "views": null,
+          "views_sample": 0,
+          "likes": null,
+          "likes_sample": 0
         },
         "7d": {
           "uploads": 6,
-          "views": 466239.0,
+          "views": 472151.3333333333,
           "views_sample": 6,
-          "likes": 1796.6666666666667,
+          "likes": 1849.0,
           "likes_sample": 6
         },
         "30d": {
           "uploads": 18,
-          "views": 864108.3888888889,
+          "views": 866424.7777777778,
           "views_sample": 18,
-          "likes": 13136.166666666666,
+          "likes": 13151.555555555555,
           "likes_sample": 18
         },
         "1y": {
           "uploads": 144,
-          "views": 1583379.8819444445,
+          "views": 1584046.5069444445,
           "views_sample": 144,
-          "likes": 12107.145833333334,
+          "likes": 12115.041666666666,
           "likes_sample": 144
         },
         "all": null
@@ -5407,23 +5407,23 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 781677.0,
+          "views": 800862.0,
           "views_sample": 1,
-          "likes": 9646.0,
+          "likes": 9825.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 6,
-          "views": 1570128.6666666667,
+          "views": 1579826.3333333333,
           "views_sample": 6,
-          "likes": 12725.5,
+          "likes": 12801.5,
           "likes_sample": 6
         },
         "1y": {
           "uploads": 92,
-          "views": 689480.7065217391,
+          "views": 690348.5869565217,
           "views_sample": 92,
-          "likes": 11080.869565217392,
+          "likes": 11087.54347826087,
           "likes_sample": 92
         },
         "all": null
@@ -5461,16 +5461,16 @@
         },
         "1y": {
           "uploads": 27,
-          "views": 20552335.0,
+          "views": 20553971.14814815,
           "views_sample": 27,
-          "likes": 223426.2962962963,
+          "likes": 223440.40740740742,
           "likes_sample": 27
         },
         "all": {
           "uploads": 152,
-          "views": 10244432.40131579,
+          "views": 10245026.171052631,
           "views_sample": 152,
-          "likes": 632004.1381578947,
+          "likes": 631992.1052631579,
           "likes_sample": 152
         }
       }
@@ -5507,16 +5507,16 @@
         },
         "1y": {
           "uploads": 1,
-          "views": 119254.0,
+          "views": 119335.0,
           "views_sample": 1,
-          "likes": 5001.0,
+          "likes": 5003.0,
           "likes_sample": 1
         },
         "all": {
           "uploads": 20,
-          "views": 15605319.65,
+          "views": 15606353.8,
           "views_sample": 20,
-          "likes": 301571.55,
+          "likes": 301575.7,
           "likes_sample": 20
         }
       }
@@ -5553,9 +5553,9 @@
         },
         "1y": {
           "uploads": 3,
-          "views": 896080.3333333334,
+          "views": 897115.6666666666,
           "views_sample": 3,
-          "likes": 25511.666666666668,
+          "likes": 25521.0,
           "likes_sample": 3
         },
         "all": null
@@ -5571,25 +5571,25 @@
       },
       "windows": {
         "1d": {
-          "uploads": 8,
-          "views": 2804532.25,
-          "views_sample": 8,
-          "likes": 42240.875,
-          "likes_sample": 8
+          "uploads": 4,
+          "views": 826775.75,
+          "views_sample": 4,
+          "likes": 18711.75,
+          "likes_sample": 4
         },
         "7d": {
           "uploads": 20,
-          "views": 3287554.95,
+          "views": 3502302.45,
           "views_sample": 20,
-          "likes": 40798.9,
+          "likes": 44632.55,
           "likes_sample": 20
         },
         "30d": {
-          "uploads": 61,
-          "views": 2690492.180327869,
-          "views_sample": 61,
-          "likes": 31962.16393442623,
-          "likes_sample": 61
+          "uploads": 58,
+          "views": 2742718.724137931,
+          "views_sample": 58,
+          "likes": 32118.896551724138,
+          "likes_sample": 58
         },
         "1y": null,
         "all": null
@@ -5627,16 +5627,16 @@
         },
         "1y": {
           "uploads": 2,
-          "views": 149866.0,
+          "views": 149877.0,
           "views_sample": 2,
           "likes": 4244.5,
           "likes_sample": 2
         },
         "all": {
           "uploads": 35,
-          "views": 8218798.628571428,
+          "views": 8219150.971428571,
           "views_sample": 35,
-          "likes": 373845.0857142857,
+          "likes": 373840.3142857143,
           "likes_sample": 35
         }
       }
@@ -5659,24 +5659,24 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 621549.0,
+          "views": 631504.0,
           "views_sample": 1,
-          "likes": 21280.0,
+          "likes": 21547.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 6,
-          "views": 318272.5,
+          "views": 320081.8333333333,
           "views_sample": 6,
-          "likes": 4964.833333333333,
+          "likes": 5012.666666666667,
           "likes_sample": 6
         },
         "1y": {
-          "uploads": 56,
-          "views": 233804.1607142857,
-          "views_sample": 56,
-          "likes": 5204.071428571428,
-          "likes_sample": 56
+          "uploads": 55,
+          "views": 217694.05454545454,
+          "views_sample": 55,
+          "likes": 5173.181818181818,
+          "likes_sample": 55
         },
         "all": null
       }
@@ -5706,17 +5706,17 @@
         },
         "30d": {
           "uploads": 7,
-          "views": 1531039.142857143,
+          "views": 1540515.2857142857,
           "views_sample": 7,
-          "likes": 8702.0,
+          "likes": 8742.42857142857,
           "likes_sample": 7
         },
         "1y": {
-          "uploads": 58,
-          "views": 3497790.9310344825,
-          "views_sample": 58,
-          "likes": 23960.55172413793,
-          "likes_sample": 58
+          "uploads": 57,
+          "views": 3470673.98245614,
+          "views_sample": 57,
+          "likes": 23767.087719298244,
+          "likes_sample": 57
         },
         "all": null
       }
@@ -5753,9 +5753,9 @@
         },
         "1y": {
           "uploads": 10,
-          "views": 30804699.4,
+          "views": 30844220.8,
           "views_sample": 10,
-          "likes": 262826.8,
+          "likes": 262936.0,
           "likes_sample": 10
         },
         "all": null
@@ -5779,77 +5779,77 @@
         },
         "7d": {
           "uploads": 1,
-          "views": 117286.0,
+          "views": 119321.0,
           "views_sample": 1,
-          "likes": 7324.0,
+          "likes": 7412.0,
           "likes_sample": 1
         },
         "30d": {
           "uploads": 1,
-          "views": 117286.0,
+          "views": 119321.0,
           "views_sample": 1,
-          "likes": 7324.0,
+          "likes": 7412.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 38,
-          "views": 1804735.9473684211,
+          "views": 1807358.894736842,
           "views_sample": 38,
-          "likes": 27441.842105263157,
+          "likes": 27459.394736842107,
           "likes_sample": 38
         },
         "all": {
           "uploads": 253,
-          "views": 30907437.019762848,
+          "views": 30909448.640316207,
           "views_sample": 253,
-          "likes": 301371.20553359686,
+          "likes": 301378.5533596838,
           "likes_sample": 253
         }
       }
     },
     {
       "channel_id": "UCxOzbkk0bdVl6-tH1Fcajfg",
-      "subscribers": 12200000,
+      "subscribers": 12300000,
       "featured": {
-        "videoId": "0eNR0uUrqm8",
-        "title": "BETA SQUAD COME EAT WITH US: Niko & AJ Edition (FINALE)",
-        "publishedAt": "2026-12-05T20:05:57+00:00"
+        "videoId": "J-r_fvwCqnQ",
+        "title": "BETA SQUAD MURDER MYSTERY",
+        "publishedAt": "2026-12-13T18:30:13+00:00"
       },
       "windows": {
         "1d": {
-          "uploads": 0,
-          "views": null,
-          "views_sample": 0,
-          "likes": null,
-          "likes_sample": 0
+          "uploads": 1,
+          "views": 312760.0,
+          "views_sample": 1,
+          "likes": 21158.0,
+          "likes_sample": 1
         },
         "7d": {
-          "uploads": 0,
-          "views": null,
-          "views_sample": 0,
-          "likes": null,
-          "likes_sample": 0
+          "uploads": 1,
+          "views": 312760.0,
+          "views_sample": 1,
+          "likes": 21158.0,
+          "likes_sample": 1
         },
         "30d": {
-          "uploads": 5,
-          "views": 5120471.0,
-          "views_sample": 5,
-          "likes": 93121.0,
-          "likes_sample": 5
+          "uploads": 6,
+          "views": 4344533.666666667,
+          "views_sample": 6,
+          "likes": 81366.16666666667,
+          "likes_sample": 6
         },
         "1y": {
           "uploads": 25,
-          "views": 7024961.24,
+          "views": 6730351.48,
           "views_sample": 25,
-          "likes": 139516.44,
+          "likes": 132655.36,
           "likes_sample": 25
         },
         "all": {
-          "uploads": 211,
-          "views": 10434375.004739337,
-          "views_sample": 211,
-          "likes": 262443.36018957343,
-          "likes_sample": 211
+          "uploads": 212,
+          "views": 10389425.344339622,
+          "views_sample": 212,
+          "likes": 261322.04716981133,
+          "likes_sample": 212
         }
       }
     },
@@ -5871,30 +5871,30 @@
         },
         "7d": {
           "uploads": 2,
-          "views": 260941.5,
+          "views": 325609.5,
           "views_sample": 2,
-          "likes": 5848.0,
+          "likes": 7022.5,
           "likes_sample": 2
         },
         "30d": {
           "uploads": 8,
-          "views": 1683095.75,
+          "views": 1710386.5,
           "views_sample": 8,
-          "likes": 36138.5,
+          "likes": 36600.125,
           "likes_sample": 8
         },
         "1y": {
           "uploads": 95,
-          "views": 5869674.978947368,
+          "views": 5879450.863157894,
           "views_sample": 95,
-          "likes": 126760.92631578947,
+          "likes": 126881.28421052631,
           "likes_sample": 95
         },
         "all": {
           "uploads": 393,
-          "views": 7054965.826972011,
+          "views": 7058135.992366413,
           "views_sample": 393,
-          "likes": 225677.7531806616,
+          "likes": 225714.12213740457,
           "likes_sample": 393
         }
       }
@@ -5924,23 +5924,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 25043968.0,
+          "views": 25225544.0,
           "views_sample": 1,
-          "likes": 143014.0,
+          "likes": 144168.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 29,
-          "views": 14566723.586206896,
+          "views": 14586345.172413792,
           "views_sample": 29,
-          "likes": 193311.44827586206,
+          "likes": 193417.2068965517,
           "likes_sample": 29
         },
         "all": {
           "uploads": 272,
-          "views": 18700166.63970588,
+          "views": 18703026.79411765,
           "views_sample": 272,
-          "likes": 571081.2022058824,
+          "likes": 571084.5036764706,
           "likes_sample": 272
         }
       }
@@ -5970,23 +5970,23 @@
         },
         "30d": {
           "uploads": 1,
-          "views": 62680.0,
+          "views": 62951.0,
           "views_sample": 1,
-          "likes": 3128.0,
+          "likes": 3137.0,
           "likes_sample": 1
         },
         "1y": {
           "uploads": 7,
-          "views": 123267.71428571429,
+          "views": 123570.85714285714,
           "views_sample": 7,
-          "likes": 4657.857142857143,
+          "likes": 4662.0,
           "likes_sample": 7
         },
         "all": {
           "uploads": 69,
-          "views": 6015106.279411765,
+          "views": 6015792.470588235,
           "views_sample": 68,
-          "likes": 142164.83582089553,
+          "likes": 142171.94029850746,
           "likes_sample": 67
         }
       }
